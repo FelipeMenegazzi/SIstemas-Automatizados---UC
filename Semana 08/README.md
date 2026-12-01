@@ -47,6 +47,6 @@ A captura do arquivo de design reúne as oito telas. Na última linha, a tela **
 
 **Apresentação offline.** Baixe o [supervisório em HTML](prototipo/supervisorio-r101.html) e abra-o no navegador. As oito telas funcionam com clique ou teclado. Seis usam exportações do projeto. As telas Processo H e Processo parado usam o desenho de Processo com os textos e estados dos respectivos frames. Os 34 destinos e as áreas de clique foram conferidos no HTML.
 
-**Acesso pelo link.** Felipe executou os cinco casos com a conta que pode editar o projeto. Em uma verificação separada da gravação, em 1 de dezembro de 2026, Felipe confirmou que o link de apresentação abriu diretamente na tela Processo, com o tanque R-101 a 58%.
+**Acesso pelo link.** Felipe executou os cinco casos com a conta que pode editar o projeto. Em uma verificação separada da gravação, o link de apresentação abriu diretamente na tela Processo, com o tanque R-101 a 58%.
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view) · [Índice das atividades](../README.md)
