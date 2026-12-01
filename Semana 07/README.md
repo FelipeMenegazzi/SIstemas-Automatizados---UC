@@ -27,6 +27,6 @@ T01 foi registrado aos 2015 ms de observação e T02 aos 3063 ms. A tabela infor
 
 ![Temporizador com PT e ET em 3000 ms e saída ligada](evidencias/tp07-ativado.jpg)
 
-**Pendência.** Publicar o link compartilhável do programa no PLC Simulator Online. A entrega aqui documenta o exercício obrigatório do atraso de partida. Intermitência, contador CTU e a sequência adicional aparecem como extensões no roteiro.
+No [projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh), a terceira rede contém o temporizador `T1` (TON), ajustado em 3000 ms, e a saída `MOTOR_DELAY`.
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1aAAJjfQKAnBg_l3YS_dTPwFVBHH0RDNd/view) · [Índice das atividades](../README.md)

@@ -47,6 +47,6 @@ O [Verilog exportado pelo CircuitVerse](tp04-partida.v) contém as cinco entrada
 
 O projeto público foi reaberto pelo link acima. O Verilog gerado depois da publicação é idêntico ao arquivo deste repositório.
 
-**Pendência.** Publicar o link do programa Ladder no PLC Simulator Online. Os resultados das oito combinações já estão registrados na tabela e no CSV.
+No [projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh), a segunda rede usa `S`, `G` e o contato negado `E` para comandar a bobina `M`. A mesma montagem reúne as semanas 04, 06 e 07.
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view) · [Índice das atividades](../README.md)
