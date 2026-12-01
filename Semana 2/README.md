@@ -27,3 +27,6 @@ O LED segue o botão. A classificação serial considera falha de leitura, alarm
 [ ] Criar circuito próprio, carregar sketch, executar casos, registrar link e captura de execução. A simulação não verifica calibração, imunidade eletromagnética ou segurança física.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view).
+
+## Execução registrada
+[Projeto Wokwi](https://wokwi.com/projects/482169843026064385) — compilação e execução confirmadas pela sessão automatizada. Cinco linhas completas observadas em [amostras_serial.csv](amostras_serial.csv): ADC 0, 24 °C, botão solto, NORMAL. Atenção, alarme, falha e acionamento do botão ainda não foram testados; captura visual pendente.

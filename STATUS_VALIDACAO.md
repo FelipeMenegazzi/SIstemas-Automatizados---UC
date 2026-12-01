@@ -24,3 +24,6 @@ Os resultados previstos nos documentos não equivalem a medições executadas. V
 - Semana 3: [planilha com dez amostras](Semana%203/aquisicao.xlsx); variação de entradas ainda pendente.
 - Semana 5: [imagem GRAFCET](Semana%205/grafcet.png).
 - Semana 9: [endereçamento](Semana%209/enderecamento.xlsx) e [diagrama em PDF](Semana%209/rede.pdf).
+
+## Última execução
+TP02: circuito e código inseridos, biblioteca instalada, simulação normal registrada (ADC 0, 24 °C, botão solto). Demais condições e captura pendentes. TP03: nova sessão apresentou descrição divergente; conferir o projeto. TP08: reteste de cliques não confirmado.

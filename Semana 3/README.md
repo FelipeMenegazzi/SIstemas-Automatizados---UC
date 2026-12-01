@@ -18,3 +18,6 @@ Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1GXF
 
 ## Planilha
 [aquisicao.xlsx](aquisicao.xlsx): dez amostras reais, fórmulas e gráfico. Todas as amostras são de condição normal com ADC 0. As demais condições permanecem pendentes.
+
+## Nova conferência
+A nova sessão de navegador apresentou descrição de circuito e formato serial divergentes da execução anterior. Por isso, a correspondência atual entre o projeto salvo e o código publicado precisa ser conferida; os registros anteriores permanecem identificados como resultados daquela sessão, não como validação das condições de limite.

@@ -25,3 +25,6 @@ Foram criadas as telas Processo, Alarmes e Manutenção, variantes para H, HH e 
 ## Revisão de navegação
 
 Foram adicionadas 34 áreas clicáveis alinhadas aos botões, com destinos verificados pela API do Figma. Três ações inconsistentes foram removidas. A inspeção estrutural não substitui a validação de cliques em Present. [Abrir apresentação](https://www.figma.com/proto/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219&starting-point-node-id=1%3A219).
+
+## Reteste de apresentação
+O reteste não confirmou transições: a ferramenta de navegador não conseguiu posicionar os cliques nas áreas dos botões. As conexões verificadas no arquivo continuam publicadas, mas não foram declaradas aprovadas em Present.
