@@ -1,6 +1,6 @@
 # Semana 8 — Supervisório R-101
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 Criar no Figma três frames navegáveis: Processo (tanque, nível, qualidade, bomba, modo, comandos e comunicação); Alarmes (horário, origem, prioridade, reconhecimento, ação); Manutenção (permissivos, comunicação, último comando/retorno e perfil). Navegação bidirecional via Processo. Confirmação específica para parar P-101.
 
