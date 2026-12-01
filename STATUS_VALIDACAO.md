@@ -11,7 +11,7 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 | 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
 | 6 | Testes do selo pendentes no PLC. |
 | 7 | Testes do TON pendentes no PLC. |
-| 8 | [Arquivo Figma](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU) criado; validação do protótipo pendente. |
+| 8 | [Protótipo Figma](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219) com 8 frames (3 telas principais, estados e confirmação), 37 ligações criadas; testes Present pendentes. |
 | 9 | Arquitetura editável disponível; revisão de endereçamento e cenários pendente. |
 
 Os resultados previstos nos documentos não equivalem a medições executadas. Verificar cada link e os arquivos antes de entregar.
