@@ -12,6 +12,9 @@ Modelar três estados com uma luz ativa por vez. E0 inicial (quadrado duplo) ati
 
 Testar por percurso manual: inicialização, 7,9 e 8 s em E0; 9,9 e 10 s em E1; 2,9 e 3 s em E2; reinício e hipótese de falha. Anotar marcação ativa e resultado observado. Definir estado seguro e justificar.
 
-Pendências: arquivo grafcet.drawio, PNG/PDF exportado, tabela de testes e NOTAS.md de limites. Atividades de porta e esteira não incluídas por não integrarem o exercício explicitamente marcado obrigatório.
+Pendências: revisão dos cenários e validação final pelo estudante. Atividades de porta e esteira não incluídas por não integrarem o exercício explicitamente marcado obrigatório.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1D6k-N5wZDGC1FtJXwEs0PAnkyTyrHSpD/view).
+
+## Arquivos
+[grafcet.drawio](grafcet.drawio) · [grafcet.png](grafcet.png) · [casos de teste](casos_teste.csv) · [notas](NOTAS.md). [Validação lógica complementar](../validacao_local/resultados.csv).

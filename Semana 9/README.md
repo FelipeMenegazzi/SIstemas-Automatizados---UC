@@ -15,6 +15,9 @@ Planilha: abas Nós, Matriz, Riscos e Testes. Comparar Modbus RTU, PROFINET e Et
 | T03 IP duplicado em A | Identificar e corrigir conflito | Pendente |
 | T04 Fibra à supervisão removida | Controle local permanece | Pendente |
 
-Pendências: rede.drawio, PDF exportado, enderecamento.xlsx, mapa completo e percurso documental dos testes. Não alegar tráfego ou desempenho medido em projeto apenas documental.
+Pendências: validação física da rede e revisão dos resultados documentais. Não alegar tráfego ou desempenho medido em projeto apenas documental.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/10YcaSFoi_WXUxfyV-Lhtw-oFXdbZAcPt/view).
+
+## Arquivos e verificação
+[Diagrama editável](rede.drawio) · [PDF](rede.pdf) · [Endereçamento, matriz, riscos e testes](enderecamento.xlsx) · [Verificação documental](verificacao_documental.md). A análise do grafo não substitui testes de rede física.

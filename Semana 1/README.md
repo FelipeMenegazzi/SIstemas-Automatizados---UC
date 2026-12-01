@@ -14,7 +14,7 @@ Permitir passagem de pessoas por uma porta motorizada, evitando fechamento enqua
 - Perturbação: objeto bloqueando a passagem. Interromper o fechamento e reabrir.
 - Falha: informação de posição incoerente. Bloquear movimento automático, impedir fechamento e sinalizar manutenção. Estado de emergência depende da análise de risco; no modelo didático assume-se rota de fuga com abertura segura quando possível.
 
-[Diagrama editável](porta.drawio). Abra em diagrams.net, revise e exporte em PNG.
+[Diagrama editável](porta.drawio). Revise em diagrams.net; imagem disponível abaixo.
 
 ## Validação manual a realizar
 | Cenário | Esperado | Observado |
@@ -28,3 +28,6 @@ Permitir passagem de pessoas por uma porta motorizada, evitando fechamento enqua
 O modelo não comprova segurança de uma instalação real.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1fWFDms3P_3PIxJKPwXJBi63kvNIrSt0b/view).
+
+## Imagem do modelo
+[porta.png](porta.png). [Verificação lógica complementar](../validacao_local/resultados.csv).
