@@ -27,3 +27,7 @@ O sistema funcionará através de um Controlador Lógico Programável (CLP), com
 * Mayara
 * Felipe Menegazzi - 824152542
 * Támer Issa Ubaid - 823119535
+
+## Atividades individuais — Semanas 1 a 9
+
+Os materiais das pastas Semana 1 a Semana 9 foram elaborados com assistência de inteligência artificial, a partir dos enunciados oficiais, e permanecem sujeitos à revisão e validação pelo estudante. Resultados esperados não equivalem a testes executados. Esta nota refere-se apenas às atividades individuais, não ao projeto em grupo A3.
