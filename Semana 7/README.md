@@ -1,6 +1,6 @@
 # Semana 7 — Partida temporizada
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 Criar START, STOP_OK, EMG_OK, TON T1 (PT=3 s) e MOTOR_DELAY. A entrada do TON é START AND STOP_OK AND EMG_OK. A bobina de saída segue T1.Q. Ao remover qualquer permissivo, o temporizador não retentivo deve zerar.
 
