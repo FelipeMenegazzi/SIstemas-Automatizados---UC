@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "author": "Modelo assistido por IA",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 100,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 20,
+      "left": 340,
+      "attrs": {
+        "color": "green",
+        "bounce": "0"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 250,
+      "left": 360,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 40,
+      "left": 470,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r",
+      "top": 95,
+      "left": 470,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 135,
+      "left": 360,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "uno:2",
+      "btn:1.l",
+      "green",
+      []
+    ],
+    [
+      "btn:2.l",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:A0",
+      "pot:SIG",
+      "green",
+      []
+    ],
+    [
+      "uno:5V",
+      "pot:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "pot:GND",
+      "black",
+      []
+    ],
+    [
+      "uno:8",
+      "r:1",
+      "green",
+      []
+    ],
+    [
+      "r:2",
+      "led:A",
+      "green",
+      []
+    ],
+    [
+      "led:C",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:4",
+      "dht:SDA",
+      "green",
+      []
+    ],
+    [
+      "uno:5V",
+      "dht:VCC",
+      "red",
+      []
+    ],
+    [
+      "uno:GND.2",
+      "dht:GND",
+      "black",
+      []
+    ]
+  ]
+}
