@@ -1,4 +1,4 @@
-// Modelo de aquisição assistido por IA; validar em simulação.
+// Modelo de aquisição; validar em simulação.
 const byte BTN=2, LED=8;
 const char* classificar(float p){
   if(p<0||p>100) return "FALHA";
