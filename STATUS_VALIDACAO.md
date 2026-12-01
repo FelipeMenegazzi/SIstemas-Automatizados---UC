@@ -5,13 +5,13 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 | Semana | Estado |
 |---|---|
 | 1 | Diagrama editável disponível; validação manual pendente. |
-| 2 | [Projeto Wokwi](https://wokwi.com/projects/482169843026064385) criado; código e circuito ainda precisam ser inseridos e testados. |
-| 3 | [Projeto Wokwi](https://wokwi.com/projects/482169718883022849) executado; dez leituras seriais registradas em condição normal; variação de entradas pendente; planilha publicada. |
-| 4 | CircuitVerse e PLC acessíveis; montagem não concluída por limitações da interface automatizada. |
+| 2 | [Projeto Wokwi](https://wokwi.com/projects/482169843026064385) compilação e execução em condição normal registradas (ADC 0, 24 °C, botão solto); demais condições e captura pendentes. |
+| 3 | [Projeto Wokwi](https://wokwi.com/projects/482169718883022849) executado; dez leituras seriais registradas em condição normal; planilha publicada; conferir divergência da última sessão e testar variação das entradas. |
+| 4 | Tabela-verdade gerada e conferida no CircuitVerse; projeto persistente, capturas e execução Ladder pendentes. |
 | 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
 | 6 | Testes do selo pendentes no PLC. |
-| 7 | Testes do TON pendentes no PLC. |
-| 8 | [Protótipo Figma](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219) com 8 frames (3 telas principais, estados e confirmação), 37 ligações criadas; testes Present pendentes. |
+| 7 | Montagem parcial no PLC; ordem das instruções, unidade do TON e execução pendentes. |
+| 8 | [Protótipo Figma](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219) com 8 frames (3 telas principais, estados e confirmação), 37 ligações inicialmente criadas, com revisão posterior de 34 áreas clicáveis; testes Present pendentes. |
 | 9 | Arquitetura editável disponível; revisão de endereçamento e cenários pendente. |
 
 Os resultados previstos nos documentos não equivalem a medições executadas. Verificar cada link e os arquivos antes de entregar.
