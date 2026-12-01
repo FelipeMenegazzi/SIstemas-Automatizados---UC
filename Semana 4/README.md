@@ -39,3 +39,5 @@ No segundo circuito, A e B alimentaram três saídas independentes. Foram aplica
 | 1 | 0 | 0 | 1 | 0 |
 
 [Capturas das quatro combinações de portas](evidencias/tp04-portas-4-casos.jpg) · [Capturas das oito combinações de partida](evidencias/tp04-partida-8-casos.jpg)
+
+[PLC com autorização em 110](evidencias/tp04-ladder-110.jpg) · [PLC com emergência em 111](evidencias/tp04-ladder-111.jpg)

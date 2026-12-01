@@ -26,3 +26,13 @@ Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1CMZ
 Os sete casos conferem com o esperado. O registro segue a ordem de operação e inclui quatorze estados. O motor permaneceu ligado ao soltar START. Abrir STOP_OK, EMG_OK ou OL_OK desligou a bobina. START com emergência ativa manteve a bobina desligada. Após a liberação dos permissivos com START solto, o motor permaneceu parado.
 
 [Casos T01–T07](casos_teste.csv) · [Estados observados no simulador](evidencias/tp06-plc.csv)
+
+| Cenário no PLC | Observação |
+|---|---|
+| [Partida](evidencias/tp06-partida.jpg) | START = 1, MOTOR = 1 |
+| [Selo](evidencias/tp06-selo.jpg) | START = 0, MOTOR = 1 |
+| [Parada](evidencias/tp06-parada.jpg) | STOP_OK = 0, MOTOR = 0 |
+| [Emergência](evidencias/tp06-emergencia.jpg) | EMG_OK = 0, MOTOR = 0 |
+| [Partida bloqueada](evidencias/tp06-bloqueio.jpg) | START = 1 e EMG_OK = 0, MOTOR = 0 |
+| [Sobrecarga](evidencias/tp06-sobrecarga.jpg) | OL_OK = 0, MOTOR = 0 |
+| [Rearme](evidencias/tp06-rearme.jpg) | Permissivos saudáveis, START = 0, MOTOR = 0 |
