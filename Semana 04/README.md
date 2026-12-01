@@ -41,6 +41,10 @@ Os oito resultados coincidiram. Na passagem de 110 para 111, acionar a emergênc
 
 As três saídas foram lidas separadamente para cada combinação. O modelo lógico local também reproduziu as oito autorizações da partida. [Capturas das portas](img/tp04-portas-4-casos.jpg) · [Verificação complementar](../validacao_local/resultados.csv)
 
+## Arquivo do circuito
+
+O [Verilog exportado pelo CircuitVerse](tp04-partida.v) contém as cinco entradas e as quatro saídas da montagem. Na conferência local das atribuições lógicas do arquivo, as 32 combinações das entradas reproduziram a tabela de partida e as três portas isoladas.
+
 **Pendência.** Publicar os links próprios do CircuitVerse e do PLC Simulator Online. O projeto do CircuitVerse foi salvo no navegador. O compartilhamento nas duas plataformas depende de autenticação.
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view) · [Índice das atividades](../README.md)
