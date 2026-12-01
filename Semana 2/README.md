@@ -1,6 +1,6 @@
 # Semana 2 — Estação de monitoramento
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 ## Montagem no Wokwi
 Arduino Uno: botão D2 para GND com INPUT_PULLUP, potenciômetro A0 com 5 V/GND, LED D8 com resistor 220 Ω, DHT22 em D4 com alimentação e terra. Instale a biblioteca DHT.
