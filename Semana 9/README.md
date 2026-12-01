@@ -1,6 +1,6 @@
 # Semana 9 — Redes industriais
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 Cenário: sala de supervisão a 120 m das células, interferência eletromagnética elevada, tolerância de parada de 15 minutos e quatro novos nós previstos. Célula A: CLP, HMI, duas remotas e três inversores; célula B: controlador legado Modbus RTU; supervisão: SCADA.
 
