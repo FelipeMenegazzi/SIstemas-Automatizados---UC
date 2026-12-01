@@ -31,13 +31,15 @@ A captura do arquivo de design reúne as oito telas. Na última linha, a tela **
 
 ![Oito telas do supervisório no editor do Figma](evidencias/visao-geral-figma.webp)
 
-| Caso | Condição e resposta prevista | Evidência no arquivo | Resultado em Present |
-|---|---|---|---|
-| T01 | 58%, GOOD · normal e comandos visíveis | [Processo normal](evidencias/processo-normal.png) | Confirmado visualmente em sessão anterior |
-| T02 | 78% · atenção H | Processo H exibe 78% e ATENÇÃO H | Clique pendente |
-| T03 | 92% · alarme HH destacado e listado | [Processo HH](evidencias/processo-hh.png) e [lista de alarmes](evidencias/alarmes.png) | Clique pendente |
-| T04 | Comunicação BAD · dado inválido e comandos bloqueados | [Falha de comunicação](evidencias/falha-comunicacao.png) | Clique pendente |
-| T05 | Parar P-101 · exibir confirmação específica | A tela pergunta “Parar a bomba P-101?” e mostra as duas opções | Clique pendente |
+| Caso | Instante no vídeo | Resultado observado em Present |
+|---|---|---|
+| T01 · Operação normal | 00:01 | A tela Processo exibe 58%, qualidade GOOD, bomba em RUN e os comandos de operação. |
+| T02 · Nível alto | 00:07 | Ao selecionar 78% H, a tela muda para Processo H e mostra 78% e ATENÇÃO H. |
+| T03 · Nível alto-alto | 00:10 e 00:42 | Processo HH exibe 92% e ALARME HH. Mais tarde, a tela Alarmes lista HH para R-101, com prioridade alta e sem reconhecimento. |
+| T04 · Falha de comunicação | 00:14 | Processo BAD substitui o nível por `--- %`, indica qualidade e comunicação BAD e exibe “Comandos remotos bloqueados”. Os botões de partida e parada ficam indisponíveis nessa tela. |
+| T05 · Parada da bomba | 00:21 e 00:25 | Após o comando Parar P-101, aparece “Parar a bomba P-101?”. Ao confirmar, a tela muda para Processo parado e a bomba passa a STOP. |
+
+[Assistir à gravação dos cinco testes em Present](evidencias/validacao-present.mp4?raw=true) · [Abrir o arquivo de vídeo](evidencias/validacao-present.mp4)
 
 ![Tela Processo do supervisório com nível normal de 58%](evidencias/processo-normal.png)
 
@@ -45,6 +47,6 @@ A captura do arquivo de design reúne as oito telas. Na última linha, a tela **
 
 **Apresentação offline.** Baixe o [supervisório em HTML](prototipo/supervisorio-r101.html) e abra-o no navegador. As oito telas funcionam com clique ou teclado. Seis usam exportações do projeto. As telas Processo H e Processo parado usam o desenho de Processo com os textos e estados dos respectivos frames. Os 34 destinos e as áreas de clique foram conferidos no HTML.
 
-**Pendências.** Executar T02–T05 em Present e confirmar o acesso de visualização por quem receber o link. Na última tentativa, o navegador ficou em carregamento por falha de inicialização do WebGL.
+**Acesso pelo link.** Felipe executou os cinco casos com a conta que pode editar o projeto. Resta conferir a abertura da tela inicial por um visitante ou por alguém com permissão apenas para visualizar.
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view) · [Índice das atividades](../README.md)

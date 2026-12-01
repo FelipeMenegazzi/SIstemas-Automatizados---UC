@@ -1,6 +1,6 @@
 id;cenario;esperado;obtido;situacao
-T01;58% GOOD;Normal e comandos disponíveis;58% NORMAL GOOD e botões visíveis em Present;OK VISUAL
-T02;78%;Atenção H;Captura do editor: Processo H exibe 78% e ATENÇÃO H;PENDENTE EM PRESENT
-T03;92%;Alarme HH;Captura do editor: Processo HH exibe 92% e ALARME HH. A lista traz HH de prioridade alta como não reconhecido;PENDENTE EM PRESENT
-T04;COMM_PLC BAD;Dados inválidos e comandos bloqueados;Captura do editor: Processo BAD mostra --- %, qualidade BAD e a mensagem Comandos remotos bloqueados;PENDENTE EM PRESENT
-T05;Parar P-101;Confirmação específica;Captura do editor: A tela pergunta Parar a bomba P-101? e oferece Cancelar e Confirmar;PENDENTE EM PRESENT
+T01;58% GOOD;Normal e comandos disponíveis;00:01 — 58% NORMAL, qualidade GOOD, bomba em RUN e comandos visíveis;CONFIRMADO EM PRESENT
+T02;78%;Atenção H;00:07 — Processo H mostra 78% e ATENÇÃO H;CONFIRMADO EM PRESENT
+T03;92%;HH destacado e listado;00:10 — 92% e ALARME HH. 00:42 — HH aparece na lista como alta prioridade e não reconhecido;CONFIRMADO EM PRESENT
+T04;COMM_PLC BAD;Dados inválidos e comandos bloqueados;00:14 — nível inválido, qualidade e comunicação BAD, aviso de bloqueio e comandos de partida e parada indisponíveis;CONFIRMADO EM PRESENT
+T05;Parar P-101;Confirmação específica;00:21 — aparece a confirmação para P-101. 00:25 — após Confirmar, Processo parado mostra STOP;CONFIRMADO EM PRESENT
