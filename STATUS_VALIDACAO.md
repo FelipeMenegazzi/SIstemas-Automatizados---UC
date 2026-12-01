@@ -5,9 +5,9 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 | Semana | Estado |
 |---|---|
 | 1 | Diagrama editável disponível; validação manual pendente. |
-| 2 | Seis condições de entrada registradas no Wokwi, com NORMAL, ATENCAO, ALARME e acionamento do botão. Falha do sensor e observação do LED durante o acionamento pendentes. [Registro da semana](Semana%202/README.md) |
+| 2 | Seis condições de entrada registradas no Wokwi, com NORMAL, ATENCAO, ALARME e acionamento do botão. LED observado nos dois estados. Com o sinal do DHT22 desconectado, a leitura foi FALHA e voltou a NORMAL após a reconexão. [Registro da semana](Semana%202/README.md) |
 | 3 | 53 amostras reais do Wokwi. Conversão, fronteiras de 70% e 85%, mínimo, meio, máximo e botão conferidos. [Registro da semana](Semana%203/README.md) |
-| 4 | Oito combinações no PLC conferem com a tabela do CircuitVerse. Projeto CircuitVerse salvo no navegador. Teste das portas isoladas e links próprios pendentes. [Registro da semana](Semana%204/README.md) |
+| 4 | Oito combinações da partida executadas no CircuitVerse e no PLC, com resultados idênticos. AND, OR e NOT testadas nas quatro combinações de entradas. Links próprios dos simuladores pendentes de autenticação. [Registro da semana](Semana%204/README.md) |
 | 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
 | 6 | PLC Simulator Online executado. Os sete casos de partida, selo, proteções e rearme atenderam ao esperado. [Registro da semana](Semana%206/README.md) |
 | 7 | PLC Simulator Online executado. Os cinco casos do TON atenderam ao esperado. PT = 3000 ms. [Registro da semana](Semana%207/README.md) |

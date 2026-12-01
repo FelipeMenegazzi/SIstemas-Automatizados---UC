@@ -24,7 +24,7 @@ O LED segue o botão. A classificação serial considera falha de leitura, alarm
 | 200 | 45 | Solto | Alarme | ALARME |
 | 200 | 25 | Pressionado | Normal, LED aceso | NORMAL, botão 1 |
 
-As classificações e o estado do botão foram lidos no monitor serial. A confirmação visual do LED durante o acionamento e o teste de falha do DHT22 ficam em aberto.
+As classificações e o estado do botão foram lidos no monitor serial. Em uma rodada adicional com ADC 0 e 24 °C, o LED permaneceu apagado com o botão solto e acendeu durante o acionamento.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view).
 
@@ -33,3 +33,9 @@ Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1YC2
 [Projeto Wokwi](https://wokwi.com/projects/482169843026064385) · [Amostras da primeira execução](amostras_serial.csv) · [Monitor serial com entradas variadas](evidencias/tp02.csv) · [Alarme](evidencias/tp02-alarme.jpg) · [Teste do botão](evidencias/tp02-botao.jpg)
 
 O botão passou de 0 para 1 e retornou a 0 com ADC 200 e temperatura de 25 °C. As dependências da compilação estão em [libraries.txt](libraries.txt).
+
+## Falha e recuperação do sensor
+
+Com a ligação de dados entre D4 e o DHT22 temporariamente removida no editor, o monitor registrou `0,nan,0,FALHA`. Após restaurar a ligação e reiniciar, registrou `0,24.00,0,NORMAL`. O ensaio foi feito em uma cópia de trabalho aberta no navegador. Ao abrir o projeto publicado em uma sessão nova, o Wokwi solicitou instalar **DHT sensor library** para compilar.
+
+[Sensor desconectado](evidencias/tp02-falha.jpg) · [LED com botão solto](evidencias/tp02-led-solto.jpg) · [LED com botão pressionado](evidencias/tp02-led-pressionado.jpg)

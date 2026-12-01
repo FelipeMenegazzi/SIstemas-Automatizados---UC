@@ -21,3 +21,5 @@ Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1aAA
 O TON foi configurado em milissegundos, com PT = 3000. A leitura feita aos 2015 ms de observação mostrou ET = 1980 ms, Q = 0 e MOTOR_DELAY = 0. Aos 3063 ms de observação, ET atingiu 3000 ms, Q = 1 e a bobina ligou. A emergência zerou o TON e desligou a saída. O teste de STOP durante a contagem ocorreu em um segundo ciclo, com tempo de observação contado novamente a partir da partida.
 
 [Casos T01–T05](casos_teste.csv) · [Amostras de ET, Q e saída](evidencias/tp07-plc.csv)
+
+[TON com ET = 3000 ms e saída ligada](evidencias/tp07-ativado.jpg) · [Reset por emergência](evidencias/tp07-reset.jpg)
