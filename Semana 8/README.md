@@ -29,3 +29,9 @@ Foram adicionadas 34 áreas clicáveis alinhadas aos botões, com destinos verif
 ## Reteste de apresentação
 
 O navegador ficou em “Loading” ao abrir o modo Present. O console informou falha de inicialização do WebGL. Na inspeção do arquivo, as [34 áreas com evento ON_CLICK](evidencias/navegacao.csv) apontam para frames existentes. Em BAD não há ação de partida ou parada. A tela Confirmar parada leva a Processo parado ao confirmar e a Processo ao cancelar. O resultado visual anterior de T01 está preservado. Os cliques de T02–T05 continuam sem confirmação em Present.
+
+## Apresentação sem internet
+
+Baixe [supervisorio-r101.html](prototipo/supervisorio-r101.html) e abra o arquivo no navegador. Os controles respondem a clique ou a Tab e Enter. A versão reúne as oito telas e reproduz os 34 destinos do arquivo Figma. Seis telas usam exportações do projeto. Processo H e Processo parado usam o desenho de Processo com os textos e estados lidos nos respectivos frames.
+
+Na conferência do HTML, os 34 destinos existem e o centro de cada botão pertence a uma única área ativa. Foram conferidos os caminhos de H, HH, BAD, Alarmes, Manutenção, cancelamento, parada e nova partida. Esses resultados se referem à versão offline. O teste no modo Present do Figma continua pendente nos casos T02–T05.

@@ -11,7 +11,7 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 | 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
 | 6 | PLC Simulator Online executado. Os sete casos de partida, selo, proteções e rearme atenderam ao esperado. [Registro da semana](Semana%206/README.md) |
 | 7 | PLC Simulator Online executado. Os cinco casos do TON atenderam ao esperado. PT = 3000 ms. [Registro da semana](Semana%207/README.md) |
-| 8 | Oito frames e 34 áreas de clique com destino conferido. T01 teve evidência visual em sessão anterior. T02–T05 em Present pendentes por falha de inicialização do WebGL. [Registro da semana](Semana%208/README.md) |
+| 8 | Oito frames e 34 áreas de clique com destino conferido. T01 teve evidência visual em sessão anterior. T02–T05 em Present pendentes por falha de inicialização do WebGL. [Apresentação offline de contingência](Semana%208/prototipo/supervisorio-r101.html). [Registro da semana](Semana%208/README.md) |
 | 9 | Arquitetura editável disponível; revisão de endereçamento e cenários pendente. |
 
 Os resultados previstos nos documentos não equivalem a medições executadas. Verificar cada link e os arquivos antes de entregar.
