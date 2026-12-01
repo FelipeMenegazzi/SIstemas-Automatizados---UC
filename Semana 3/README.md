@@ -1,6 +1,6 @@
 # Semana 3 — Aquisição de sinais
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 Evoluir o circuito da Semana 2. Ler botão D2 e potenciômetro A0; documentar também as demais E/S utilizadas. Converter bruto (0 a 1023) em percentual e temperatura simulada (0–100 °C). Usar ponto flutuante: percentual = bruto × 100 / 1023; temperatura = percentual. Corrente equivalente = 4 + 0,16 × percentual; tensão = percentual / 10.
 
