@@ -6,7 +6,7 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 |---|---|
 | 1 | Diagrama editável disponível; validação manual pendente. |
 | 2 | [Projeto Wokwi](https://wokwi.com/projects/482169843026064385) criado; código e circuito ainda precisam ser inseridos e testados. |
-| 3 | [Projeto Wokwi](https://wokwi.com/projects/482169718883022849) criado; circuito inserido; compilação bloqueada por conversão de operadores em entidades HTML durante transferência. Dez leituras reais pendentes. |
+| 3 | [Projeto Wokwi](https://wokwi.com/projects/482169718883022849) executado; dez leituras seriais registradas em condição normal; variação de entradas e planilha no GitHub pendentes. |
 | 4 | CircuitVerse e PLC acessíveis; montagem não concluída por limitações da interface automatizada. |
 | 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
 | 6 | Testes do selo pendentes no PLC. |
@@ -15,3 +15,6 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 | 9 | Arquitetura editável disponível; revisão de endereçamento e cenários pendente. |
 
 Os resultados previstos nos documentos não equivalem a medições executadas. Verificar cada link e os arquivos antes de entregar.
+
+## Validação complementar
+32 verificações dos modelos JavaScript das semanas 1, 4, 5, 6 e 7 aprovadas. Ver [código e resultados](validacao_local/README.md); não substituem testes nas ferramentas obrigatórias. Semana 5: fonte GRAFCET atualizada com barras de transição. Semana 8: cinco capturas dos frames exportadas.

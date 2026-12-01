@@ -11,3 +11,7 @@ Planilha: colunas amostra, bruto, percentual, temperatura, corrente, tensão e e
 Pendências: link público Wokwi, link da planilha, tabela de E/S, casos com esperado/obtido/situação e conclusão sobre limites do ADC e simulação.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1GXFc6svx61V-_sJiHfQAKj6fozzrrtp9/view).
+
+## Execução Wokwi
+
+[Projeto próprio TP03](https://wokwi.com/projects/482169718883022849). Compilação e execução confirmadas. O arquivo [amostras_serial.csv](amostras_serial.csv) registra dez linhas consecutivas obtidas do monitor serial. Todas possuem ADC 0, botão 0, percentual e temperatura 0,00, estado NORMAL. A mudança do potenciômetro e os testes dos demais limites não foram concluídos pela automação.

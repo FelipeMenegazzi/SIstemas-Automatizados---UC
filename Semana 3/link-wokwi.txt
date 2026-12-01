@@ -1,2 +1,2 @@
 https://wokwi.com/projects/482169718883022849
-Projeto criado; validar compilação e coletar amostras reais.
+Compilação e execução confirmadas; dez leituras registradas. Variação de entradas pendente.
