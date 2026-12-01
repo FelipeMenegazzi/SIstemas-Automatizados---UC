@@ -1,0 +1,7 @@
+tag,tipo,unidade,acesso,descricao
+LT_101.PV,REAL,%,R,Nivel medido
+LT_101.QUALITY,ENUM,-,R,Qualidade do nivel
+P_101.CMD,BOOL,-,RW,Comando da bomba
+P_101.STATUS,ENUM,-,R,Retorno da bomba
+P_101.MODE,ENUM,-,R,Modo de controle
+COMM_PLC,ENUM,-,R,Qualidade da comunicacao
