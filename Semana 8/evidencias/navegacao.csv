@@ -1,0 +1,35 @@
+tela;controle;evento;destino
+Processo;Alarmes;ON_CLICK;Alarmes
+Processo;Manutenção;ON_CLICK;Manutenção
+Processo;Parar P-101;ON_CLICK;Confirmar parada
+Processo;78% H;ON_CLICK;Processo H
+Processo;92% HH;ON_CLICK;Processo HH
+Processo;Falha BAD;ON_CLICK;Processo BAD
+Processo H;Alarmes;ON_CLICK;Alarmes
+Processo H;Manutenção;ON_CLICK;Manutenção
+Processo H;Parar P-101;ON_CLICK;Confirmar parada
+Processo H;58% Normal;ON_CLICK;Processo
+Processo H;92% HH;ON_CLICK;Processo HH
+Processo H;Falha BAD;ON_CLICK;Processo BAD
+Processo HH;Alarmes;ON_CLICK;Alarmes
+Processo HH;Manutenção;ON_CLICK;Manutenção
+Processo HH;Parar P-101;ON_CLICK;Confirmar parada
+Processo HH;58% Normal;ON_CLICK;Processo
+Processo HH;78% H;ON_CLICK;Processo H
+Processo HH;Falha BAD;ON_CLICK;Processo BAD
+Processo BAD;Alarmes;ON_CLICK;Alarmes
+Processo BAD;Manutenção;ON_CLICK;Manutenção
+Processo BAD;58% Normal;ON_CLICK;Processo
+Processo BAD;78% H;ON_CLICK;Processo H
+Processo BAD;92% HH;ON_CLICK;Processo HH
+Processo parado;Alarmes;ON_CLICK;Alarmes
+Processo parado;Manutenção;ON_CLICK;Manutenção
+Processo parado;Partir;ON_CLICK;Processo
+Processo parado;58% Normal;ON_CLICK;Processo
+Processo parado;78% H;ON_CLICK;Processo H
+Processo parado;92% HH;ON_CLICK;Processo HH
+Processo parado;Falha BAD;ON_CLICK;Processo BAD
+Alarmes;Voltar ao processo;ON_CLICK;Processo
+Manutenção;Voltar ao processo;ON_CLICK;Processo
+Confirmar parada;Cancelar;ON_CLICK;Processo
+Confirmar parada;Confirmar;ON_CLICK;Processo parado

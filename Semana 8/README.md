@@ -1,6 +1,6 @@
 # Semana 8 — Supervisório R-101
 
-Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Atividade individual de Sistemas Automatizados. Os resultados observados estão identificados abaixo.
 
 Criar no Figma três frames navegáveis: Processo (tanque, nível, qualidade, bomba, modo, comandos e comunicação); Alarmes (horário, origem, prioridade, reconhecimento, ação); Manutenção (permissivos, comunicação, último comando/retorno e perfil). Navegação bidirecional via Processo. Confirmação específica para parar P-101.
 
@@ -8,13 +8,13 @@ Dicionário mínimo: LT_101.PV (REAL, %, R), LT_101.QUALITY (ENUM, R), P_101.CMD
 
 | Caso | Estímulo | Esperado | Obtido |
 |---|---|---|---|
-| T01 | 58%, GOOD | Normal, comandos disponíveis | Pendente |
-| T02 | 78% | Atenção H | Pendente |
-| T03 | 92% | Alarme HH destacado | Pendente |
-| T04 | Comunicação BAD | Dado inválido, comandos bloqueados | Pendente |
-| T05 | Parar P-101 | Confirmação específica | Pendente |
+| T01 | 58%, GOOD | Normal, comandos disponíveis | Verificado visualmente em sessão anterior |
+| T02 | 78% | Atenção H | Clique em Present pendente |
+| T03 | 92% | Alarme HH destacado | Clique em Present pendente |
+| T04 | Comunicação BAD | Dado inválido, comandos bloqueados | Clique em Present pendente |
+| T05 | Parar P-101 | Confirmação específica | Clique em Present pendente |
 
-Pendências: protótipo próprio em Present, link de visualização, tags.csv, casos_teste.csv e capturas das três telas. Contingência em diagrams.net se autenticação indisponível.
+Os arquivos [tags.csv](tags.csv) e [casos_teste.csv](casos_teste.csv) registram as variáveis e os resultados por cenário.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view).
 
@@ -27,4 +27,5 @@ Foram criadas as telas Processo, Alarmes e Manutenção, variantes para H, HH e 
 Foram adicionadas 34 áreas clicáveis alinhadas aos botões, com destinos verificados pela API do Figma. Três ações inconsistentes foram removidas. A inspeção estrutural não substitui a validação de cliques em Present. [Abrir apresentação](https://www.figma.com/proto/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219&starting-point-node-id=1%3A219).
 
 ## Reteste de apresentação
-O reteste não confirmou transições: a ferramenta de navegador não conseguiu posicionar os cliques nas áreas dos botões. As conexões verificadas no arquivo continuam publicadas, mas não foram declaradas aprovadas em Present.
+
+O navegador ficou em “Loading” ao abrir o modo Present. O console informou falha de inicialização do WebGL. Na inspeção do arquivo, as [34 áreas com evento ON_CLICK](evidencias/navegacao.csv) apontam para frames existentes. Em BAD não há ação de partida ou parada. A tela Confirmar parada leva a Processo parado ao confirmar e a Processo ao cancelar. O resultado visual anterior de T01 está preservado. Os cliques de T02–T05 continuam sem confirmação em Present.

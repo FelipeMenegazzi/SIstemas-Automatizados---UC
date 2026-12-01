@@ -1,6 +1,6 @@
 id;cenario;esperado;obtido;situacao
-T01;START por 2 s;Q=0 saída=0;;PENDENTE
-T02;START por 3 s;Q=1 saída=1;;PENDENTE
-T03;STOP durante ET;ET=0 saída=0;;PENDENTE
-T04;Emergência com saída ativa;Q=0 saída=0;;PENDENTE
-T05;Liberar falha sem START;Saída=0;;PENDENTE
+T01;START por 2 s;Q=0 saída=0;ET=1980 ms Q=0 saída=0 aos 2015 ms de observação;OK
+T02;START por 3 s;Q=1 saída=1;ET=3000 ms Q=1 saída=1;OK
+T03;STOP durante ET;ET=0 saída=0;ET=0 Q=0 saída=0;OK
+T04;Emergência com saída ativa;Q=0 saída=0;ET=0 Q=0 saída=0;OK
+T05;Liberar falha sem START;Saída=0;ET=0 Q=0 saída=0;OK

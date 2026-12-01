@@ -1,0 +1,15 @@
+caso,STOP_OK,EMG_OK,OL_OK,MOTOR,START
+pronto,1,1,1,0,0
+partida,1,1,1,1,1
+selo,1,1,1,1,0
+parada,0,1,1,0,0
+liberacao,1,1,1,0,0
+repartida,1,1,1,1,1
+retencao,1,1,1,1,0
+emergencia,1,0,1,0,0
+bloqueio,1,0,1,0,1
+retorno,1,1,1,0,0
+partida2,1,1,1,1,1
+selo2,1,1,1,1,0
+sobrecarga,1,1,0,0,0
+rearme,1,1,1,0,0

@@ -1,0 +1,7 @@
+caso,START,STOP_OK,EMG_OK,MOTOR_DELAY,PT_ms,ET_ms,Q,tempo_observacao_ms
+contagem,1,1,1,0,3000,198,0,182
+contagem,1,1,1,0,3000,1980,0,2015
+contagem,1,1,1,1,3000,3000,1,3063
+emergencia,1,1,0,0,3000,0,0,3730
+rearme,0,1,1,0,3000,0,0,4193
+parada-durante-contagem,1,0,1,0,3000,0,0,1419

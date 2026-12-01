@@ -5,13 +5,13 @@ Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente de
 | Semana | Estado |
 |---|---|
 | 1 | Diagrama editável disponível; validação manual pendente. |
-| 2 | [Projeto Wokwi](https://wokwi.com/projects/482169843026064385) compilação e execução em condição normal registradas (ADC 0, 24 °C, botão solto); demais condições e captura pendentes. |
-| 3 | [Projeto Wokwi](https://wokwi.com/projects/482169718883022849) executado; dez leituras seriais registradas em condição normal; planilha publicada; conferir divergência da última sessão e testar variação das entradas. |
-| 4 | Tabela-verdade gerada e conferida no CircuitVerse; projeto persistente, capturas e execução Ladder pendentes. |
+| 2 | Seis condições de entrada registradas no Wokwi, com NORMAL, ATENCAO, ALARME e acionamento do botão. Falha do sensor e observação do LED durante o acionamento pendentes. [Registro da semana](Semana%202/README.md) |
+| 3 | 53 amostras reais do Wokwi. Conversão, fronteiras de 70% e 85%, mínimo, meio, máximo e botão conferidos. [Registro da semana](Semana%203/README.md) |
+| 4 | Oito combinações no PLC conferem com a tabela do CircuitVerse. Projeto CircuitVerse salvo no navegador. Teste das portas isoladas e links próprios pendentes. [Registro da semana](Semana%204/README.md) |
 | 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
-| 6 | Testes do selo pendentes no PLC. |
-| 7 | Montagem parcial no PLC; ordem das instruções, unidade do TON e execução pendentes. |
-| 8 | [Protótipo Figma](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219) com 8 frames (3 telas principais, estados e confirmação), 37 ligações inicialmente criadas, com revisão posterior de 34 áreas clicáveis; testes Present pendentes. |
+| 6 | PLC Simulator Online executado. Os sete casos de partida, selo, proteções e rearme atenderam ao esperado. [Registro da semana](Semana%206/README.md) |
+| 7 | PLC Simulator Online executado. Os cinco casos do TON atenderam ao esperado. PT = 3000 ms. [Registro da semana](Semana%207/README.md) |
+| 8 | Oito frames e 34 áreas de clique com destino conferido. T01 teve evidência visual em sessão anterior. T02–T05 em Present pendentes por falha de inicialização do WebGL. [Registro da semana](Semana%208/README.md) |
 | 9 | Arquitetura editável disponível; revisão de endereçamento e cenários pendente. |
 
 Os resultados previstos nos documentos não equivalem a medições executadas. Verificar cada link e os arquivos antes de entregar.
@@ -21,11 +21,6 @@ Os resultados previstos nos documentos não equivalem a medições executadas. V
 
 ## Arquivos complementares publicados
 - Semana 1: [imagem do modelo](Semana%201/porta.png).
-- Semana 3: [planilha com dez amostras](Semana%203/aquisicao.xlsx); variação de entradas ainda pendente.
+- Semana 3: [planilha com dez amostras](Semana%203/aquisicao.xlsx); [53 amostras com variação de entradas](Semana%203/evidencias/tp03.csv).
 - Semana 5: [imagem GRAFCET](Semana%205/grafcet.png).
 - Semana 9: [endereçamento](Semana%209/enderecamento.xlsx) e [diagrama em PDF](Semana%209/rede.pdf).
-
-## Última execução
-TP02: circuito e código inseridos, biblioteca instalada, simulação normal registrada (ADC 0, 24 °C, botão solto). Demais condições e captura pendentes. TP03: nova sessão apresentou descrição divergente; conferir o projeto. TP08: reteste de cliques não confirmado.
-
-CircuitVerse TP04: tabela gerada e conferida (8 combinações); sem projeto salvo, login necessário. TP06: nenhuma execução válida confirmada. TP07: montagem parcial com instruções fora de ordem em editor redirecionado, sem teste válido. As evidências exigidas continuam pendentes.
