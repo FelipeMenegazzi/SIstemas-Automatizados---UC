@@ -20,3 +20,6 @@ No PLC Simulator Online, crie START, STOP_OK, EMG_OK, OL_OK e MOTOR. Permissivos
 Testar também sobrecarga e retomada sem START. Não manter START acionado ao liberar a falha; discutir prevenção de religamento não intencional. Publicar link próprio e capturas de partida, selo, parada e emergência. Não incluir RUN/READY nem reversão adicional. Simulação lógica não comprova segurança funcional.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1CMZ3R_kyNFNiGYkceYQL-YtTW4_NngTm/view).
+
+## Nova tentativa de execução
+O navegador abriu o editor e iniciou a inserção de instruções, mas não retornou montagem válida ou resultados verificáveis. Testes no PLC continuam pendentes.

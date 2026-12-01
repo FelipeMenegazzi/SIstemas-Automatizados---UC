@@ -27,3 +27,5 @@ Os resultados previstos nos documentos não equivalem a medições executadas. V
 
 ## Última execução
 TP02: circuito e código inseridos, biblioteca instalada, simulação normal registrada (ADC 0, 24 °C, botão solto). Demais condições e captura pendentes. TP03: nova sessão apresentou descrição divergente; conferir o projeto. TP08: reteste de cliques não confirmado.
+
+CircuitVerse TP04: tabela gerada e conferida (8 combinações); sem projeto salvo, login necessário. TP06: nenhuma execução válida confirmada. TP07: montagem parcial com instruções fora de ordem em editor redirecionado, sem teste válido. As evidências exigidas continuam pendentes.

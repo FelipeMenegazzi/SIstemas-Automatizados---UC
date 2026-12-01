@@ -22,3 +22,5 @@ Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/15Bx
 ## Execução no CircuitVerse
 
 Circuito gerado por Tools > Combinational Analysis, com S, G, E e M. As oito linhas da tabela-verdade foram verificadas na ferramenta: apenas S=1, G=1, E=0 produz M=1. O projeto não foi salvo na conta por falta de autenticação; captura, link próprio persistente, identificação final dos componentes e comparação com PLC continuam pendentes. O link genérico do editor não é um projeto salvo.
+
+O Ladder equivalente e as portas isoladas ainda precisam ser executados. A geração da tabela no CircuitVerse não representa oito testes individuais em um projeto salvo.
