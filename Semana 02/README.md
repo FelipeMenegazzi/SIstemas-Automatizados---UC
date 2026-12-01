@@ -33,6 +33,16 @@ O LED apagado e aceso foi observado em um ensaio separado com ADC 0 e 24 °C. A 
 
 [CSV inicial](amostras_serial.csv) · [CSV com entradas variadas](evidencias/tp02.csv) · [Alarme](evidencias/tp02-alarme.jpg) · [Botão](evidencias/tp02-botao.jpg) · [LED solto](evidencias/tp02-led-solto.jpg) · [Falha do DHT22](evidencias/tp02-falha.jpg)
 
-**Situação da entrega.** Os sete casos integrados estão registrados. O roteiro intermediário também propõe cinco acionamentos consecutivos, mínimo/meio/máximo do potenciômetro e varreduras imediatamente abaixo, no valor e acima dos limiares. O CSV da semana não documenta essas séries completas.
+## Séries intermediárias no Wokwi
+
+Em 1 de dezembro de 2026, o monitor serial registrou as três séries abaixo. O CSV contém uma leitura por ponto observado e identifica cada acionamento e soltura.
+
+| Série | Condição mantida | Leituras e resultado |
+|---|---|---|
+| Posição | DHT22 a 25 °C, botão solto | ADC 0 e 399 deram `NORMAL`. Em 400, 401, 512 e 749 apareceu `ATENCAO`. Em 750, 751 e 1023 apareceu `ALARME`. |
+| Temperatura | ADC 200, botão solto | 29,9 °C deu `NORMAL`. 30,0, 30,1 e 39,9 °C deram `ATENCAO`. 40,0 e 40,1 °C deram `ALARME`. |
+| Botão | ADC 200, DHT22 a 25 °C | Nos cinco ciclos consecutivos, o comando passou de 0 para 1 ao pressionar e voltou a 0 ao soltar. O estado permaneceu `NORMAL`. |
+
+[26 observações do monitor serial](evidencias/tp02-series.csv)
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view) · [Índice das atividades](../README.md)

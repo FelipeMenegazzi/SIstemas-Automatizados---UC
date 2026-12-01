@@ -5,7 +5,7 @@ Cada README reúne o objetivo da atividade, a implementação, os casos de teste
 | Semana | Resultado e pendência |
 |---|---|
 | [01 · Porta automática](Semana%2001/README.md) | Cinco cenários conferidos por leitura do modelo funcional e cinco respostas confirmadas em JavaScript. |
-| [02 · Estação de monitoramento](Semana%2002/README.md) | Sete casos integrados no Wokwi, incluindo falha e recuperação do DHT22. As séries intermediárias de cinco acionamentos e a varredura completa do potenciômetro e dos limiares não estão integralmente registradas. |
+| [02 · Estação de monitoramento](Semana%2002/README.md) | Sete casos integrados no Wokwi, incluindo falha e recuperação do DHT22. Mais 26 observações registram os cinco ciclos do botão, o mínimo, o meio e o máximo do potenciômetro e os dois lados de cada limiar de ADC e temperatura. |
 | [03 · Aquisição e escalonamento de sinais](Semana%2003/README.md) | 53 amostras do Wokwi conferidas com o cálculo independente. Limites exatos e falha verificados em teste local da função. A2 confirmado no Wokwi com ADC zero, cinco amostras consecutivas com o botão pressionado e retorno a 0 ao soltar. |
 | [04 · Partida condicionada](Semana%2004/README.md) | Oito combinações executadas nas duas ferramentas e quatro combinações de portas isoladas no CircuitVerse. Faltam os links próprios dos projetos do CircuitVerse e do PLC. |
 | [05 · Semáforo em GRAFCET](Semana%2005/README.md) | Sete cenários registrados no percurso documental do GRAFCET e confirmados pelo modelo JavaScript. |
