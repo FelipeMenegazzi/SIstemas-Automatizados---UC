@@ -1,0 +1,2 @@
+https://wokwi.com/projects/482169843026064385
+Projeto criado; implementação no editor e testes ainda pendentes.
