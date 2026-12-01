@@ -1,6 +1,6 @@
 # Semana 5 — Semáforo GRAFCET
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 Modelar três estados com uma luz ativa por vez. E0 inicial (quadrado duplo) ativa vermelho por 8 s; E1 ativa verde por 10 s; E2 ativa amarelo por 3 s; retorno a E0. Ciclo teórico de 21 s, apenas didático, não dimensionamento viário real.
 
