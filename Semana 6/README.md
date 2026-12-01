@@ -1,6 +1,6 @@
 # Semana 6 — Partida com selo
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 No PLC Simulator Online, crie START, STOP_OK, EMG_OK, OL_OK e MOTOR. Permissivos saudáveis valem 1. Monte contatos de permissivos em série antes da derivação START/MOTOR, com bobina MOTOR ao final.
 
