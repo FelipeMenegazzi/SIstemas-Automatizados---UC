@@ -1,2 +1,3 @@
 https://wokwi.com/projects/482169843026064385
-Código, circuito, biblioteca DHT e execução confirmados em condição normal. Outros cenários pendentes.
+
+Os resultados das execuções estão no README.md desta semana.

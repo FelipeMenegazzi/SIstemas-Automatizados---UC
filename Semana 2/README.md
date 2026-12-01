@@ -1,41 +1,38 @@
-# Semana 2 — Estação de monitoramento
+# Semana 02 — Estação de monitoramento
 
-Atividade individual de Sistemas Automatizados. Os resultados observados estão identificados abaixo.
+A estação usa um Arduino Uno para ler posição, temperatura e um comando digital. O monitor serial classifica o processo, enquanto o LED acompanha o botão. [Abrir o projeto no Wokwi](https://wokwi.com/projects/482169843026064385)
 
-## Montagem no Wokwi
-Arduino Uno: botão D2 para GND com INPUT_PULLUP, potenciômetro A0 com 5 V/GND, LED D8 com resistor 220 Ω, DHT22 em D4 com alimentação e terra. Instale a biblioteca DHT.
+## Montagem e reprodução
 
-| Variável | Entrada/saída | Equivalente industrial |
+| Variável | Componente e ligação | Resposta |
 |---|---|---|
-| Presença de comando | D2 digital | Fim de curso |
-| Posição | A0 analógica | Transmissor |
-| Temperatura | D4 | Instrumento de temperatura |
-| Indicação | D8 saída | Sinaleiro |
+| Comando | Botão entre D2 e GND, com `INPUT_PULLUP` | Solto = HIGH e botão lógico 0. Pressionado = LOW e botão lógico 1. |
+| Posição | Potenciômetro entre 5 V e GND, cursor em A0 | Leitura analógica de 0 a 1023, equivalente à entrada de um transmissor. |
+| Temperatura | DHT22 com sinal em D4, alimentação e terra | Temperatura em °C. Uma leitura inválida gera `FALHA`. |
+| Sinalização | LED em D8, em série com resistor de 220 Ω | Acende enquanto o comando está ativo. |
 
-O LED segue o botão. A classificação serial considera falha de leitura, alarme (temperatura ≥40 °C ou bruto ≥750), atenção (≥30 °C ou ≥400), normal nos demais casos válidos.
+Abra o projeto, inicie a simulação e observe o monitor serial a 9600 bit/s. Se o Wokwi solicitar a dependência `DHT.h`, instale **DHT sensor library** no gerenciador do projeto. A cada dois segundos, o programa registra ADC, temperatura, botão e estado. [Sketch](sketch.ino) · [Circuito](diagram.json) · [Bibliotecas](libraries.txt) · [Link do projeto em texto](link-wokwi.txt)
 
-## Testes mínimos
-| Bruto | °C | Botão | Esperado | Obtido |
-|---|---|---|---|---|
-| 200 | 25 | Solto | Normal, LED apagado | NORMAL, botão 0 |
-| 500 | 25 | Solto | Atenção | ATENCAO |
-| 800 | 25 | Solto | Alarme | ALARME |
-| 200 | 35 | Solto | Atenção | ATENCAO |
-| 200 | 45 | Solto | Alarme | ALARME |
-| 200 | 25 | Pressionado | Normal, LED aceso | NORMAL, botão 1 |
+## Resultados no Wokwi
 
-As classificações e o estado do botão foram lidos no monitor serial. Em uma rodada adicional com ADC 0 e 24 °C, o LED permaneceu apagado com o botão solto e acendeu durante o acionamento.
+Uma falha de leitura tem a maior prioridade. Com o sensor válido, basta ADC ≥ 750 ou temperatura ≥ 40 °C para gerar alarme. Abaixo desses limites, ADC ≥ 400 ou temperatura ≥ 30 °C gera atenção.
 
-Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view).
+| Caso | ADC | Temperatura | Botão | Esperado | Obtido no monitor |
+|---|---:|---|---|---|---|
+| T01 | 200 | 25 °C | Solto | Normal | `NORMAL`, botão 0 |
+| T02 | 500 | 25 °C | Solto | Atenção pela posição | `ATENCAO` |
+| T03 | 800 | 25 °C | Solto | Alarme pela posição | `ALARME` |
+| T04 | 200 | 35 °C | Solto | Atenção pela temperatura | `ATENCAO` |
+| T05 | 200 | 45 °C | Solto | Alarme pela temperatura | `ALARME` |
+| T06 | 200 | 25 °C | Pressionado | Normal com botão ativo | `NORMAL`, botão 1. Ao soltar, voltou a 0. |
+| T07 | 0 | Sinal desconectado | Solto | Falha do sensor | `0,nan,0,FALHA`. Após reconectar D4, voltou a `0,24.00,0,NORMAL`. |
 
-## Execução no Wokwi
+O LED apagado e aceso foi observado em um ensaio separado com ADC 0 e 24 °C. A desconexão do sensor foi temporária. A simulação demonstra leitura e sinalização, mas não mede calibração ou imunidade a ruído.
 
-[Projeto Wokwi](https://wokwi.com/projects/482169843026064385) · [Amostras da primeira execução](amostras_serial.csv) · [Monitor serial com entradas variadas](evidencias/tp02.csv) · [Alarme](evidencias/tp02-alarme.jpg) · [Teste do botão](evidencias/tp02-botao.jpg)
+![LED aceso durante o acionamento e valor do botão no monitor serial](evidencias/tp02-led-pressionado.jpg)
 
-O botão passou de 0 para 1 e retornou a 0 com ADC 200 e temperatura de 25 °C. As dependências da compilação estão em [libraries.txt](libraries.txt).
+[CSV inicial](amostras_serial.csv) · [CSV com entradas variadas](evidencias/tp02.csv) · [Alarme](evidencias/tp02-alarme.jpg) · [Botão](evidencias/tp02-botao.jpg) · [LED solto](evidencias/tp02-led-solto.jpg) · [Falha do DHT22](evidencias/tp02-falha.jpg)
 
-## Falha e recuperação do sensor
+**Situação da entrega.** Os sete casos integrados estão registrados. O roteiro intermediário também propõe cinco acionamentos consecutivos, mínimo/meio/máximo do potenciômetro e varreduras imediatamente abaixo, no valor e acima dos limiares. O CSV da semana não documenta essas séries completas.
 
-Com a ligação de dados entre D4 e o DHT22 temporariamente removida no editor, o monitor registrou `0,nan,0,FALHA`. Após restaurar a ligação e reiniciar, registrou `0,24.00,0,NORMAL`. O ensaio foi feito em uma cópia de trabalho aberta no navegador. Ao abrir o projeto publicado em uma sessão nova, o Wokwi solicitou instalar **DHT sensor library** para compilar.
-
-[Sensor desconectado](evidencias/tp02-falha.jpg) · [LED com botão solto](evidencias/tp02-led-solto.jpg) · [LED com botão pressionado](evidencias/tp02-led-pressionado.jpg)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view) · [Índice das atividades](../README.md)

@@ -1,37 +1,46 @@
-# Semana 8 — Supervisório R-101
+# Semana 08 — Supervisório R-101
 
-Atividade individual de Sistemas Automatizados. Os resultados observados estão identificados abaixo.
+O supervisório mostra o nível do tanque R-101, a qualidade da medição e o estado da bomba P-101. A tela Processo reúne a operação, a tela Alarmes lista as ocorrências e a tela Manutenção apresenta os permissivos e o último comando. [Abrir no Figma](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219) · [Abrir em Present](https://www.figma.com/proto/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219&starting-point-node-id=1%3A219) · [Link em texto](prototipo/link-figma.txt)
 
-Criar no Figma três frames navegáveis: Processo (tanque, nível, qualidade, bomba, modo, comandos e comunicação); Alarmes (horário, origem, prioridade, reconhecimento, ação); Manutenção (permissivos, comunicação, último comando/retorno e perfil). Navegação bidirecional via Processo. Confirmação específica para parar P-101.
+## O que o operador vê
 
-Dicionário mínimo: LT_101.PV (REAL, %, R), LT_101.QUALITY (ENUM, R), P_101.CMD (BOOL, RW), P_101.STATUS (ENUM, R), P_101.MODE (ENUM, R), COMM_PLC (ENUM, R).
+| Tela | Dados e decisões |
+|---|---|
+| Processo | Nível em %, qualidade, comunicação, estado e modo da bomba. O protótipo identifica os modos manual, automático e local. |
+| Alarmes | Horário, equipamento, prioridade, reconhecimento e ação proposta. Em nível alto, verificar a tendência. Em alto-alto, interromper o enchimento. |
+| Manutenção | Qualidade da comunicação, permissão de comando remoto, último comando, retorno da bomba e perfil de acesso. |
 
-| Caso | Estímulo | Esperado | Obtido |
+O projeto tem oito telas ao contar os estados de Processo e a confirmação de parada. Alarmes e Manutenção voltam a Processo em um clique. Cancelar a parada retorna à operação. Confirmar leva ao estado **Processo parado**, de onde **Partir** retorna à operação. Com comunicação BAD, as ações remotas de partida e parada ficam bloqueadas. [34 ligações entre telas](evidencias/navegacao.csv)
+
+## Dicionário de tags
+
+| Tag | Tipo | Acesso | Significado |
 |---|---|---|---|
-| T01 | 58%, GOOD | Normal, comandos disponíveis | Verificado visualmente em sessão anterior |
-| T02 | 78% | Atenção H | Clique em Present pendente |
-| T03 | 92% | Alarme HH destacado | Clique em Present pendente |
-| T04 | Comunicação BAD | Dado inválido, comandos bloqueados | Clique em Present pendente |
-| T05 | Parar P-101 | Confirmação específica | Clique em Present pendente |
+| LT_101.PV | REAL | Leitura | Nível medido, em % |
+| LT_101.QUALITY | ENUM | Leitura | Qualidade do nível |
+| P_101.CMD | BOOL | Leitura e escrita | Comando da bomba |
+| P_101.STATUS | ENUM | Leitura | Retorno da bomba |
+| P_101.MODE | ENUM | Leitura | Modo de controle |
+| COMM_PLC | ENUM | Leitura | Qualidade da comunicação com o CLP |
 
-Os arquivos [tags.csv](tags.csv) e [casos_teste.csv](casos_teste.csv) registram as variáveis e os resultados por cenário.
+[Dicionário em CSV](tags.csv)
 
-Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view).
+## Cenários e evidências
 
-## Protótipo Figma
-[Supervisório R-101 — Processo](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219).
-Foram criadas as telas Processo, Alarmes e Manutenção, variantes para H, HH e BAD e confirmação de parada. Foram configuradas 37 ligações de navegação. Testes no modo Present e acesso público de visualização ainda pendentes.
+| Caso | Condição e resposta prevista | Evidência no arquivo | Resultado em Present |
+|---|---|---|---|
+| T01 | 58%, GOOD · normal e comandos visíveis | [Processo normal](evidencias/processo-normal.png) | Confirmado visualmente em sessão anterior |
+| T02 | 78% · atenção H | Destino Processo H configurado | Clique pendente |
+| T03 | 92% · alarme HH destacado e listado | [Processo HH](evidencias/processo-hh.png) e [lista de alarmes](evidencias/alarmes.png) | Clique pendente |
+| T04 | Comunicação BAD · dado inválido e comandos bloqueados | [Falha de comunicação](evidencias/falha-comunicacao.png) | Clique pendente |
+| T05 | Parar P-101 · exibir confirmação específica | Destinos Cancelar e Confirmar conferidos | Clique pendente |
 
-## Revisão de navegação
+![Tela Processo do supervisório com nível normal de 58%](evidencias/processo-normal.png)
 
-Foram adicionadas 34 áreas clicáveis alinhadas aos botões, com destinos verificados pela API do Figma. Três ações inconsistentes foram removidas. A inspeção estrutural não substitui a validação de cliques em Present. [Abrir apresentação](https://www.figma.com/proto/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219&starting-point-node-id=1%3A219).
+[Casos de teste em CSV](casos_teste.csv) · [Tela Manutenção](evidencias/manutencao.png) · [Origem das capturas](evidencias/README.md)
 
-## Reteste de apresentação
+**Apresentação offline.** Baixe o [supervisório em HTML](prototipo/supervisorio-r101.html) e abra-o no navegador. As oito telas funcionam com clique ou teclado. Seis usam exportações do projeto. As telas Processo H e Processo parado usam o desenho de Processo com os textos e estados dos respectivos frames. Os 34 destinos e as áreas de clique foram conferidos no HTML.
 
-O navegador ficou em “Loading” ao abrir o modo Present. O console informou falha de inicialização do WebGL. Na inspeção do arquivo, as [34 áreas com evento ON_CLICK](evidencias/navegacao.csv) apontam para frames existentes. Em BAD não há ação de partida ou parada. A tela Confirmar parada leva a Processo parado ao confirmar e a Processo ao cancelar. O resultado visual anterior de T01 está preservado. Os cliques de T02–T05 continuam sem confirmação em Present.
+**Pendências.** Executar T02–T05 em Present e confirmar o acesso de visualização por quem receber o link. Na última tentativa, o navegador ficou em carregamento por falha de inicialização do WebGL.
 
-## Apresentação sem internet
-
-Baixe [supervisorio-r101.html](prototipo/supervisorio-r101.html) e abra o arquivo no navegador. Os controles respondem a clique ou a Tab e Enter. A versão reúne as oito telas e reproduz os 34 destinos do arquivo Figma. Seis telas usam exportações do projeto. Processo H e Processo parado usam o desenho de Processo com os textos e estados lidos nos respectivos frames.
-
-Na conferência do HTML, os 34 destinos existem e o centro de cada botão pertence a uma única área ativa. Foram conferidos os caminhos de H, HH, BAD, Alarmes, Manutenção, cancelamento, parada e nova partida. Esses resultados se referem à versão offline. O teste no modo Present do Figma continua pendente nos casos T02–T05.
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view) · [Índice das atividades](../README.md)

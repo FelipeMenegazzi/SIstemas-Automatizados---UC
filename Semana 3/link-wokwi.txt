@@ -1,2 +1,3 @@
 https://wokwi.com/projects/482169718883022849
-Compilação e execução confirmadas; dez leituras registradas. Variação de entradas pendente.
+
+Os resultados das execuções estão no README.md desta semana.

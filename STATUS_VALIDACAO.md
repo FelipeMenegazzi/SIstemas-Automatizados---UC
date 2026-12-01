@@ -1,26 +1,21 @@
-# Status de validação das atividades individuais
+# Validação das atividades individuais
 
-Registro de desenvolvimento para revisão do estudante. Nenhum teste pendente deve ser apresentado como aprovado.
+Cada README reúne o objetivo da atividade, a implementação, os casos de teste, as evidências e o que resta conferir. O escopo cobre os exercícios obrigatórios das semanas 1 a 9.
 
-| Semana | Estado |
+| Semana | Resultado e pendência |
 |---|---|
-| 1 | Diagrama editável disponível; validação manual pendente. |
-| 2 | Seis condições de entrada registradas no Wokwi, com NORMAL, ATENCAO, ALARME e acionamento do botão. LED observado nos dois estados. Com o sinal do DHT22 desconectado, a leitura foi FALHA e voltou a NORMAL após a reconexão. [Registro da semana](Semana%202/README.md) |
-| 3 | 53 amostras reais do Wokwi. Conversão, fronteiras de 70% e 85%, mínimo, meio, máximo e botão conferidos. [Registro da semana](Semana%203/README.md) |
-| 4 | Oito combinações da partida executadas no CircuitVerse e no PLC, com resultados idênticos. AND, OR e NOT testadas nas quatro combinações de entradas. Links próprios dos simuladores pendentes de autenticação. [Registro da semana](Semana%204/README.md) |
-| 5 | GRAFCET editável corrigido; revisão dos cenários pendente. |
-| 6 | PLC Simulator Online executado. Os sete casos de partida, selo, proteções e rearme atenderam ao esperado. [Registro da semana](Semana%206/README.md) |
-| 7 | PLC Simulator Online executado. Os cinco casos do TON atenderam ao esperado. PT = 3000 ms. [Registro da semana](Semana%207/README.md) |
-| 8 | Oito frames e 34 áreas de clique com destino conferido. T01 teve evidência visual em sessão anterior. T02–T05 em Present pendentes por falha de inicialização do WebGL. [Apresentação offline de contingência](Semana%208/prototipo/supervisorio-r101.html). [Registro da semana](Semana%208/README.md) |
-| 9 | Arquitetura editável disponível; revisão de endereçamento e cenários pendente. |
+| [01 · Porta automática](Semana%201/README.md) | Cinco cenários conferidos por leitura do modelo funcional e cinco respostas confirmadas em JavaScript. |
+| [02 · Estação de monitoramento](Semana%202/README.md) | Sete casos integrados no Wokwi, incluindo falha e recuperação do DHT22. As séries intermediárias de cinco acionamentos e a varredura completa do potenciômetro e dos limiares não estão integralmente registradas. |
+| [03 · Aquisição e escalonamento de sinais](Semana%203/README.md) | 53 amostras do Wokwi conferidas com o cálculo independente. Limites exatos e falha verificados em teste local da função. Falta a combinação A2, botão pressionado com ADC no mínimo, no Wokwi. |
+| [04 · Partida condicionada](Semana%204/README.md) | Oito combinações executadas nas duas ferramentas e quatro combinações de portas isoladas no CircuitVerse. Faltam os links próprios dos projetos do CircuitVerse e do PLC. |
+| [05 · Semáforo em GRAFCET](Semana%205/README.md) | Sete cenários registrados no percurso documental do GRAFCET e confirmados pelo modelo JavaScript. |
+| [06 · Partida com selo em Ladder](Semana%206/README.md) | Sete casos executados no PLC, com capturas de partida, selo, proteções e rearme. Falta o link próprio do PLC. |
+| [07 · Partida temporizada com TON](Semana%207/README.md) | Cinco casos executados no PLC, com ET, Q e saída registrados. Falta o link próprio do PLC. |
+| [08 · Supervisório R-101](Semana%208/README.md) | Oito telas e 34 áreas de clique conferidas. O caso T01 tem confirmação visual anterior. Faltam T02–T05 em Present e a verificação do acesso de visualização. O último reteste parou na inicialização do WebGL. |
+| [09 · Projeto de rede industrial](Semana%209/README.md) | Cinco casos conferidos no modelo documental, incluindo a adição de um nó usando a reserva de endereços. Ensaios de tráfego e recuperação em bancada não foram executados. |
 
-Os resultados previstos nos documentos não equivalem a medições executadas. Verificar cada link e os arquivos antes de entregar.
+## Evidências complementares
 
-## Validação complementar
-32 verificações dos modelos JavaScript das semanas 1, 4, 5, 6 e 7 aprovadas. Ver [código e resultados](validacao_local/README.md); não substituem testes nas ferramentas obrigatórias. Semana 5: fonte GRAFCET atualizada com barras de transição. Semana 8: cinco capturas dos frames exportadas.
+Os modelos locais das semanas 1, 4, 5, 6 e 7 têm 32 verificações aprovadas. Os registros de Wokwi, CircuitVerse, PLC e Figma estão identificados por ferramenta dentro de cada semana. [Código e método](validacao_local/README.md) · [32 resultados em CSV](validacao_local/resultados.csv)
 
-## Arquivos complementares publicados
-- Semana 1: [imagem do modelo](Semana%201/porta.png).
-- Semana 3: [planilha com dez amostras](Semana%203/aquisicao.xlsx); [53 amostras com variação de entradas](Semana%203/evidencias/tp03.csv).
-- Semana 5: [imagem GRAFCET](Semana%205/grafcet.png).
-- Semana 9: [endereçamento](Semana%209/enderecamento.xlsx) e [diagrama em PDF](Semana%209/rede.pdf).
+A apresentação do supervisório também está disponível para uso sem internet. [Baixar o HTML da semana 8](Semana%208/prototipo/supervisorio-r101.html)

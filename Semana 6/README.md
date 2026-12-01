@@ -1,38 +1,35 @@
-# Semana 6 — Partida com selo
+# Semana 06 — Partida com selo em Ladder
 
-Atividade individual de Sistemas Automatizados. Os resultados observados estão identificados abaixo.
+Manter o motor ligado depois de soltar START e desligá-lo quando qualquer proteção abrir. O ensaio foi executado no PLC Simulator Online.
 
-No PLC Simulator Online, crie START, STOP_OK, EMG_OK, OL_OK e MOTOR. Permissivos saudáveis valem 1. Monte contatos de permissivos em série antes da derivação START/MOTOR, com bobina MOTOR ao final.
+## Entradas, saída e selo
 
-```text
-|--[STOP_OK]--[EMG_OK]--[OL_OK]--+--[START]--+--(MOTOR)--|
-|                                +--[MOTOR]--+
-```
+| Tag | Função | Significado de 1 |
+|---|---|---|
+| START | Comando momentâneo | Botão pressionado |
+| STOP_OK | Permissivo de parada | Parada liberada |
+| EMG_OK | Permissivo de emergência | Emergência liberada |
+| OL_OK | Proteção de sobrecarga | Sobrecarga ausente |
+| MOTOR | Bobina e contato auxiliar | Comando de motor ligado |
 
-| Caso | Ação | Esperado | Obtido |
-|---|---|---|---|
-| T01 | Partir com permissivos saudáveis | Motor ligado | MOTOR=1 |
-| T02 | Soltar START | Retenção | START=0 e MOTOR=1 |
-| T03 | STOP_OK=0 | Motor desligado | MOTOR=0 |
-| T04 | EMG_OK=0 | Motor desligado | MOTOR=0 |
-| T05 | START com emergência ativa | Motor desligado | START=1 e MOTOR=0 |
+Os três permissivos estão em série antes da derivação. O contato START e o contato auxiliar MOTOR estão em paralelo. A relação por varredura é `MOTOR_próximo = STOP_OK ∧ EMG_OK ∧ OL_OK ∧ (START ∨ MOTOR_anterior)`. Ao abrir uma proteção, o contato auxiliar perde o selo. No ensaio de rearme, START estava solto.
 
-Testar também sobrecarga e retomada sem START. Não manter START acionado ao liberar a falha; discutir prevenção de religamento não intencional. Publicar link próprio e capturas de partida, selo, parada e emergência. Não incluir RUN/READY nem reversão adicional. Simulação lógica não comprova segurança funcional.
+![Ladder durante a retenção, com START solto e MOTOR energizado](evidencias/tp06-selo.jpg)
 
-Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1CMZ3R_kyNFNiGYkceYQL-YtTW4_NngTm/view).
+## Sete casos no PLC
 
-## Execução no PLC Simulator Online
+| Caso | Ação | MOTOR esperado | Observado |
+|---|---|:-:|---|
+| T01 | Pressionar START com os três permissivos | 1 | [1 · partida](evidencias/tp06-partida.jpg) |
+| T02 | Soltar START com o motor ligado | 1 | [1 · selo](evidencias/tp06-selo.jpg) |
+| T03 | Abrir STOP_OK | 0 | [0 · parada](evidencias/tp06-parada.jpg) |
+| T04 | Abrir EMG_OK com o motor ligado | 0 | [0 · emergência](evidencias/tp06-emergencia.jpg) |
+| T05 | Pressionar START com emergência ativa | 0 | [0 · partida bloqueada](evidencias/tp06-bloqueio.jpg) |
+| T06 | Abrir OL_OK com o motor ligado | 0 | [0 · sobrecarga](evidencias/tp06-sobrecarga.jpg) |
+| T07 | Restabelecer os permissivos com START solto | 0 | [0 · rearme](evidencias/tp06-rearme.jpg) |
 
-Os sete casos conferem com o esperado. O registro segue a ordem de operação e inclui quatorze estados. O motor permaneceu ligado ao soltar START. Abrir STOP_OK, EMG_OK ou OL_OK desligou a bobina. START com emergência ativa manteve a bobina desligada. Após a liberação dos permissivos com START solto, o motor permaneceu parado.
+Para repetir T03, T04 e T06, parta novamente o motor antes de abrir a proteção seguinte. A liberação com START mantido pode gerar nova partida pela própria equação. A evidência de T07 corresponde ao rearme com START solto. [Casos de teste](casos_teste.csv) · [14 estados em ordem de execução](evidencias/tp06-plc.csv) · [Modelo lógico complementar](../validacao_local/resultados.csv)
 
-[Casos T01–T07](casos_teste.csv) · [Estados observados no simulador](evidencias/tp06-plc.csv)
+**Pendência.** Publicar o link compartilhável do programa no PLC Simulator Online. Os sete testes comparam o comando da bobina no simulador.
 
-| Cenário no PLC | Observação |
-|---|---|
-| [Partida](evidencias/tp06-partida.jpg) | START = 1, MOTOR = 1 |
-| [Selo](evidencias/tp06-selo.jpg) | START = 0, MOTOR = 1 |
-| [Parada](evidencias/tp06-parada.jpg) | STOP_OK = 0, MOTOR = 0 |
-| [Emergência](evidencias/tp06-emergencia.jpg) | EMG_OK = 0, MOTOR = 0 |
-| [Partida bloqueada](evidencias/tp06-bloqueio.jpg) | START = 1 e EMG_OK = 0, MOTOR = 0 |
-| [Sobrecarga](evidencias/tp06-sobrecarga.jpg) | OL_OK = 0, MOTOR = 0 |
-| [Rearme](evidencias/tp06-rearme.jpg) | Permissivos saudáveis, START = 0, MOTOR = 0 |
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1CMZ3R_kyNFNiGYkceYQL-YtTW4_NngTm/view) · [Índice das atividades](../README.md)

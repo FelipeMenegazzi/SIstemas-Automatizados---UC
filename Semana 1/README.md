@@ -1,33 +1,34 @@
-# Semana 1 — Porta automática
+# Semana 01 — Porta automática
 
-Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Modelar uma porta de acesso que abre quando uma pessoa se aproxima e impede o fechamento enquanto a passagem estiver ocupada. O modelo reúne sensores, controlador, acionamento e folha móvel. Pessoas e objetos ficam fora dessa fronteira.
 
-## Objetivo e fronteira
-Permitir passagem de pessoas por uma porta motorizada, evitando fechamento enquanto a passagem estiver ocupada. O sistema inclui sensores, controlador, acionamento e folha móvel; pessoas e objetos pertencem ao ambiente externo.
+## Como a porta decide o movimento
 
-## Modelo funcional
-- Entradas: detector de aproximação, barreira de passagem, comando de emergência e sinal de diagnóstico.
-- Retorno: fins de curso aberto e fechado confirmam a posição da folha.
-- Processamento: abrir com solicitação válida, aguardar área livre, fechar após intervalo e interromper fechamento diante de obstáculo.
-- Saídas: comandos de abertura e fechamento mutuamente exclusivos e indicação de falha.
-- Classificação: automático, com lógica programável e realimentação de posição. Não é controle contínuo de velocidade.
-- Perturbação: objeto bloqueando a passagem. Interromper o fechamento e reabrir.
-- Falha: informação de posição incoerente. Bloquear movimento automático, impedir fechamento e sinalizar manutenção. Estado de emergência depende da análise de risco; no modelo didático assume-se rota de fuga com abertura segura quando possível.
+| Elemento | Papel no modelo |
+|---|---|
+| Presença e barreira | A aproximação solicita abertura. A interrupção da barreira durante o fechamento solicita reabertura. |
+| Fins de curso | Devolvem ao controlador a informação de porta aberta ou fechada. |
+| Emergência e diagnóstico | Têm prioridade sobre os pedidos de movimento. Uma posição incoerente bloqueia o fechamento e sinaliza falha. |
+| Controlador e acionamento | Comandam abertura ou fechamento, com um sentido ativo por vez. Depois da passagem, a porta aguarda a área ficar livre para fechar. |
 
-[Diagrama editável](porta.drawio). Revise em diagrams.net; imagem disponível abaixo.
+![Diagrama funcional da porta com a fronteira, os sinais e o retorno dos fins de curso](porta.png)
 
-## Validação manual a realizar
-| Cenário | Esperado | Observado |
-|---|---|---|
-| Pessoa se aproxima | Abrir | Pendente |
-| Passagem livre após espera | Fechar | Pendente |
-| Obstáculo durante fechamento | Parar e reabrir | Pendente |
-| Posição inválida | Inibir fechamento e sinalizar | Pendente |
-| Emergência | Priorizar estado seguro | Pendente |
+[Diagrama editável no diagrams.net](porta.drawio) · [Imagem em tamanho original](porta.png)
 
-O modelo não comprova segurança de uma instalação real.
+## Verificação dos cinco cenários
 
-Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1fWFDms3P_3PIxJKPwXJBi63kvNIrSt0b/view).
+| Caso | Condição | Resposta prevista | Saída do modelo lógico |
+|---|---|---|---|
+| T01 | Porta fechada, pessoa detectada | Iniciar abertura | `ABRINDO` |
+| T02 | Porta aberta, passagem livre e espera concluída | Iniciar fechamento | `FECHANDO` |
+| T03 | Barreira interrompida durante o fechamento | Interromper e reabrir | `REABRINDO` |
+| T04 | Posição inválida com pedido de fechamento | Bloquear movimento automático | `BLOQUEADO` |
+| T05 | Emergência durante o fechamento | Priorizar a condição de emergência | `SEGURO` |
 
-## Imagem do modelo
-[porta.png](porta.png). [Verificação lógica complementar](../validacao_local/resultados.csv).
+A conferência do diagrama acompanhou o caminho sensor → controlador → acionamento → folha → fins de curso → controlador e a saída de alarme. Os cinco resultados acima vieram da execução do modelo JavaScript. O cenário de emergência pressupõe uma rota de fuga com abertura segura quando possível. O diagrama representa a lógica funcional e não mede tempo de reação da porta. [Código do modelo](../validacao_local/modelos.js) · [Resultados](../validacao_local/resultados.csv)
+
+**Percurso documental dos cinco casos.** Em T01, o sinal de presença percorre sensor → controlador → abertura. Em T02, a área livre e a espera concluída autorizam o fechamento. Em T03, a barreira informa o obstáculo ao controlador durante o fechamento e a regra do projeto pede a reabertura. Em T04, o diagnóstico entra pelo bloco prioritário e a lógica inibe o comando e sinaliza falha. Em T05, a entrada de emergência domina o pedido de movimento. A regra de espera e a política de emergência estão descritas no texto do projeto. O desenho as representa em nível de blocos.
+
+**Situação da entrega.** A revisão documental cobriu os cinco cenários, e o modelo lógico produziu as cinco respostas previstas. A atividade entrega um modelo funcional de porta.
+
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1fWFDms3P_3PIxJKPwXJBi63kvNIrSt0b/view) · [Índice das atividades](../README.md)

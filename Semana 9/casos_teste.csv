@@ -1,5 +1,6 @@
-id;cenario;esperado;obtido;situacao
-T01;Enlaces ativos;Nós alcançáveis conforme política;;PENDENTE
-T02;Gateway B desconectado;Somente legado indisponível;;PENDENTE
-T03;IP duplicado em A;Conflito identificado e corrigido;;PENDENTE
-T04;Fibra removida;Controle local ativo;;PENDENTE
+id;cenario;esperado;obtido_documental;situacao_documental;situacao_em_rede
+T01;Enlaces ativos;Caminho entre todos os nós conforme topologia;14 de 14 alcançáveis no grafo;CONFERIDO;NÃO EXECUTADO
+T02;Gateway B desconectado;Acesso a A preservado e legado indisponível;12 de 14 alcançáveis a partir do SCADA com gateway desconectado e CTRL-B isolado;CONFERIDO;NÃO EXECUTADO
+T03;IP duplicado em A;Conflito identificado e corrigido;Conflito em 10.20.30.10 e endereço proposto 10.20.30.51 livre;CONFERIDO;NÃO EXECUTADO
+T04;Fibra A removida;Caminho local preservado;CLP conectado no grafo ao switch A, à HMI, às duas remotas e aos três inversores;CONFERIDO;NÃO EXECUTADO
+T05;Incluir um nó em A;Usar a reserva sem renumerar;10.20.30.52 livre e 15 de 15 nós alcançáveis no modelo ampliado;CONFERIDO;NÃO EXECUTADO

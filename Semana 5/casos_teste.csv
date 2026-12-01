@@ -1,8 +1,8 @@
 id;cenario;esperado;obtido;situacao
-T01;E0 em 7,9 s;E0 vermelho;;PENDENTE
-T02;E0 em 8 s;E1 verde;;PENDENTE
-T03;E1 em 9,9 s;E1 verde;;PENDENTE
-T04;E1 em 10 s;E2 amarelo;;PENDENTE
-T05;E2 em 2,9 s;E2 amarelo;;PENDENTE
-T06;E2 em 3 s;E0 vermelho;;PENDENTE
-T07;Reinício;E0 vermelho;;PENDENTE
+T01;E0 em 7,9 s;E0 vermelho;E0 vermelho;CONFERIDO NO DIAGRAMA
+T02;E0 em 8 s;E1 verde;E1 verde;CONFERIDO NO DIAGRAMA
+T03;E1 em 9,9 s;E1 verde;E1 verde;CONFERIDO NO DIAGRAMA
+T04;E1 em 10 s;E2 amarelo;E2 amarelo;CONFERIDO NO DIAGRAMA
+T05;E2 em 2,9 s;E2 amarelo;E2 amarelo;CONFERIDO NO DIAGRAMA
+T06;E2 em 3 s;E0 vermelho;E0 vermelho;CONFERIDO NO DIAGRAMA
+T07;Reinício;E0 vermelho;E0 inicial vermelho;CONFERIDO NO DIAGRAMA

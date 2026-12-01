@@ -1,43 +1,46 @@
-# Semana 4 — Partida condicionada
+# Semana 04 — Partida condicionada
 
-Atividade individual de Sistemas Automatizados. Os resultados observados estão identificados abaixo.
+Comparar a partida de um motor em portas lógicas e em Ladder. Para autorizar o movimento, a partida precisa estar solicitada, a proteção fechada e a emergência liberada.
 
-S = comando de partida; G = proteção fechada; E = emergência acionada; M = autorização do motor. A lógica de autorização é M = S AND G AND NOT E. Primeiro testar portas AND, OR e NOT isoladamente no CircuitVerse. Construir o circuito e reproduzir em Ladder com S e G normalmente abertos e E negada, em série com a bobina M.
+## Da expressão ao circuito
+
+| Sinal | Significado de 0 | Significado de 1 |
+|---|---|---|
+| S | Sem comando de partida | Partida solicitada |
+| G | Proteção aberta | Proteção fechada |
+| E | Emergência liberada | Emergência acionada |
+| M | Motor sem autorização | Motor autorizado |
+
+A expressão é `M = S AND G AND NOT E`. No CircuitVerse, E passa por uma inversora antes da porta AND. No PLC Simulator Online, os contatos S e G são normalmente abertos, o contato E é negado e os três ficam em série com a bobina M. Para reproduzir, aplique as oito combinações abaixo e leia M nas duas ferramentas.
+
+## Testes da partida
 
 | S | G | E | M esperado | CircuitVerse | Ladder |
-|---|---|---|---|---|---|
-| 0 | 0 | 0 | 0 | 0 (execução) | 0 (execução) |
-| 0 | 0 | 1 | 0 | 0 (execução) | 0 (execução) |
-| 0 | 1 | 0 | 0 | 0 (execução) | 0 (execução) |
-| 0 | 1 | 1 | 0 | 0 (execução) | 0 (execução) |
-| 1 | 0 | 0 | 0 | 0 (execução) | 0 (execução) |
-| 1 | 0 | 1 | 0 | 0 (execução) | 0 (execução) |
-| 1 | 1 | 0 | 1 | 1 (execução) | 1 (execução) |
-| 1 | 1 | 1 | 0 | 0 (execução) | 0 (execução) |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 1 | 0 | 0 | 0 |
+| 1 | 1 | 0 | 1 | 1 | 1 |
+| 1 | 1 | 1 | 0 | 0 | 0 |
 
-Registrar os dois links próprios, capturas das combinações relevantes e diferenças observadas. Não incluir desafios adicionais de XOR, ventilação ou arbitragem. Modelo didático, não circuito de segurança certificado.
+Os oito resultados coincidiram. Na passagem de 110 para 111, acionar a emergência retirou a autorização mesmo com S e G mantidos em 1. [Tabela do CircuitVerse](evidencias/tp04-tabela.jpg) · [CSV do PLC em ordem de execução](evidencias/tp04-plc.csv) · [Ladder autorizado](evidencias/tp04-ladder-110.jpg) · [Ladder com emergência](evidencias/tp04-ladder-111.jpg)
 
-Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view).
+![Oito leituras de M no circuito de partida do CircuitVerse](evidencias/tp04-partida-8-casos.jpg)
 
-## Comparação das ferramentas
-
-No CircuitVerse, a análise combinacional gerou a tabela da partida condicionada. As oito combinações também foram aplicadas diretamente às entradas S, G e E. A coluna CircuitVerse registra a leitura de M no circuito em execução. O projeto com os dois circuitos abaixo foi salvo no navegador. O link de projeto vinculado à conta exige autenticação.
-
-No PLC Simulator Online, o Ladder com S e G em série e E negada produziu M=1 apenas em 110. Os oito resultados coincidiram com a tabela do CircuitVerse, inclusive a desativação imediata ao mudar de 110 para 111.
-
-[Tabela gerada no CircuitVerse](evidencias/tp04-tabela.jpg) · [Oito observações do PLC](evidencias/tp04-plc.csv)
-
-## Portas isoladas
-
-No segundo circuito, A e B alimentaram três saídas independentes. Foram aplicadas quatro combinações, com leitura direta de cada saída.
+## Verificação das portas isoladas
 
 | A | B | AND | OR | NOT A |
-|---|---|---|---|---|
+|:-:|:-:|:-:|:-:|:-:|
 | 0 | 0 | 0 | 0 | 1 |
 | 0 | 1 | 0 | 1 | 1 |
 | 1 | 1 | 1 | 1 | 0 |
 | 1 | 0 | 0 | 1 | 0 |
 
-[Capturas das quatro combinações de portas](evidencias/tp04-portas-4-casos.jpg) · [Capturas das oito combinações de partida](evidencias/tp04-partida-8-casos.jpg)
+As três saídas foram lidas separadamente para cada combinação. O modelo lógico local também reproduziu as oito autorizações da partida. [Capturas das portas](evidencias/tp04-portas-4-casos.jpg) · [Verificação complementar](../validacao_local/resultados.csv)
 
-[PLC com autorização em 110](evidencias/tp04-ladder-110.jpg) · [PLC com emergência em 111](evidencias/tp04-ladder-111.jpg)
+**Pendência.** Publicar os links próprios do CircuitVerse e do PLC Simulator Online. O projeto do CircuitVerse foi salvo no navegador. O compartilhamento nas duas plataformas depende de autenticação.
+
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view) · [Índice das atividades](../README.md)
