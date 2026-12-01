@@ -21,3 +21,7 @@ Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1dGu
 ## Protótipo Figma
 [Supervisório R-101 — Processo](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219).
 Foram criadas as telas Processo, Alarmes e Manutenção, variantes para H, HH e BAD e confirmação de parada. Foram configuradas 37 ligações de navegação. Testes no modo Present e acesso público de visualização ainda pendentes.
+
+## Revisão de navegação
+
+Foram adicionadas 34 áreas clicáveis alinhadas aos botões, com destinos verificados pela API do Figma. Três ações inconsistentes foram removidas. A inspeção estrutural não substitui a validação de cliques em Present. [Abrir apresentação](https://www.figma.com/proto/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219&starting-point-node-id=1%3A219).
