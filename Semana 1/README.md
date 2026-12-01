@@ -1,6 +1,6 @@
 # Semana 1 — Porta automática
 
-Material de estudo e implementação assistida por IA, para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
+Material de estudo para revisão e validação pelo estudante. Os resultados esperados abaixo não representam testes já executados.
 
 ## Objetivo e fronteira
 Permitir passagem de pessoas por uma porta motorizada, evitando fechamento enquanto a passagem estiver ocupada. O sistema inclui sensores, controlador, acionamento e folha móvel; pessoas e objetos pertencem ao ambiente externo.
