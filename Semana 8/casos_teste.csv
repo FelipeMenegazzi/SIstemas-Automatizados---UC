@@ -1,0 +1,6 @@
+id;cenario;esperado;obtido;situacao
+T01;58% GOOD;Normal e comandos disponíveis;;PENDENTE
+T02;78%;Atenção H;;PENDENTE
+T03;92%;Alarme HH;;PENDENTE
+T04;COMM_PLC BAD;Dados inválidos e comandos bloqueados;;PENDENTE
+T05;Parar P-101;Confirmação específica;;PENDENTE
