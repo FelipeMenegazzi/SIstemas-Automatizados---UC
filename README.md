@@ -30,4 +30,6 @@ O sistema funcionará através de um Controlador Lógico Programável (CLP), com
 
 ## Atividades individuais — Semanas 1 a 9
 
-Os materiais das pastas Semana 1 a Semana 9 foram elaborados com assistência de inteligência artificial, a partir dos enunciados oficiais, e permanecem sujeitos à revisão e validação pelo estudante. Resultados esperados não equivalem a testes executados. Esta nota refere-se apenas às atividades individuais, não ao projeto em grupo A3.
+As pastas das semanas 1 a 9 reúnem os materiais das atividades obrigatórias da disciplina, incluindo códigos, diagramas, planilhas e documentação dos testes. Os resultados e as validações estão descritos nos arquivos de cada semana.
+
+[Consultar o andamento das validações](STATUS_VALIDACAO.md).
