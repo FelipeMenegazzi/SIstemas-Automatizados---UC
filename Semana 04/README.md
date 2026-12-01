@@ -1,6 +1,6 @@
 # Semana 04 — Partida condicionada
 
-Comparar a partida de um motor em portas lógicas e em Ladder. Para autorizar o movimento, a partida precisa estar solicitada, a proteção fechada e a emergência liberada.
+Comparar a partida de um motor em portas lógicas e em Ladder. Para autorizar o movimento, a partida precisa estar solicitada, a proteção fechada e a emergência liberada. [Abrir o projeto público no CircuitVerse](https://circuitverse.org/users/491186/projects/tp04-partida-condicionada-6a30507b-e015-4589-8f99-3a48ec67d84c)
 
 ## Da expressão ao circuito
 
@@ -45,6 +45,8 @@ As três saídas foram lidas separadamente para cada combinação. O modelo lóg
 
 O [Verilog exportado pelo CircuitVerse](tp04-partida.v) contém as cinco entradas e as quatro saídas da montagem. Na conferência local das atribuições lógicas do arquivo, as 32 combinações das entradas reproduziram a tabela de partida e as três portas isoladas.
 
-**Pendência.** Publicar os links próprios do CircuitVerse e do PLC Simulator Online. O projeto do CircuitVerse foi salvo no navegador. O compartilhamento nas duas plataformas depende de autenticação.
+O projeto público foi reaberto pelo link acima. O Verilog gerado depois da publicação é idêntico ao arquivo deste repositório.
+
+**Pendência.** Publicar o link do programa Ladder no PLC Simulator Online. Os resultados das oito combinações já estão registrados na tabela e no CSV.
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view) · [Índice das atividades](../README.md)
