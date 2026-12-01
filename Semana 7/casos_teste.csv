@@ -1,0 +1,6 @@
+id;cenario;esperado;obtido;situacao
+T01;START por 2 s;Q=0 saída=0;;PENDENTE
+T02;START por 3 s;Q=1 saída=1;;PENDENTE
+T03;STOP durante ET;ET=0 saída=0;;PENDENTE
+T04;Emergência com saída ativa;Q=0 saída=0;;PENDENTE
+T05;Liberar falha sem START;Saída=0;;PENDENTE
