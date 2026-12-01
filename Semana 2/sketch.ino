@@ -1,4 +1,4 @@
-// Exemplo didático assistido por IA. Validar no Wokwi.
+// Exemplo didático. Validar no Wokwi.
 #include <DHT.h>
 const byte BOTAO=2, LED=8, SENSOR=4;
 DHT dht(SENSOR,DHT22);
