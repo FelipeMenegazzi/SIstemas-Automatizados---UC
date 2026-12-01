@@ -1,0 +1,5 @@
+id;cenario;esperado;obtido;situacao
+T01;Enlaces ativos;Nós alcançáveis conforme política;;PENDENTE
+T02;Gateway B desconectado;Somente legado indisponível;;PENDENTE
+T03;IP duplicado em A;Conflito identificado e corrigido;;PENDENTE
+T04;Fibra removida;Controle local ativo;;PENDENTE
