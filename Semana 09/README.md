@@ -1,6 +1,6 @@
 # Semana 09 — Projeto de rede industrial
 
-Interligar a supervisão e duas células industriais a 120 m, em ambiente com interferência eletromagnética, com previsão de quatro novos nós e tolerância de parada de 15 minutos. O projeto é documental. [Diagrama em PDF](rede.pdf) · [Fonte no diagrams.net](rede.drawio) · [Planilha de endereçamento, matriz, riscos e testes](enderecamento.xlsx)
+Interligar a supervisão e duas células industriais a 120 m, em ambiente com interferência eletromagnética, com previsão de quatro novos nós e tolerância de parada de 15 minutos. O projeto é documental. [Diagrama em PDF](diagrama/rede.pdf) · [Fonte no diagrams.net](diagrama/rede.drawio) · [Planilha de endereçamento, matriz, riscos e testes](planilhas/enderecamento.xlsx)
 
 ## Arquitetura e endereçamento
 
@@ -38,7 +38,7 @@ As notas são estimativas de projeto. A compatibilidade é eliminatória. PROFIN
 
 ![Comparação do alcance de cada nó no grafo normal e com o gateway B desconectado](evidencias/alcance-no-modelo.png)
 
-[Registro documental original de T01 a T04](verificacao_documental.md) · [Casos documentais e situação dos ensaios em rede](casos_teste.csv)
+[Registro documental original de T01 a T04](testes/verificacao_documental.md) · [Casos documentais e situação dos ensaios em rede](testes/casos_teste.csv)
 
 **Situação da entrega.** Os cinco cenários têm resultado documental neste README. O CSV distingue a verificação documental dos ensaios em rede. A aba Testes da planilha conserva o roteiro original de bancada T01–T04. Não há medição de tráfego, latência ou tempo de recuperação. O enunciado define a entrega como projeto documental.
 

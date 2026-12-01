@@ -33,6 +33,10 @@ O canal chegou ao máximo na amostra 16 e permaneceu nesse valor até a 53. O bo
 
 Os valores exatos de 70% e 85% ficam entre códigos inteiros do ADC. Em teste local da função `classificar` extraída do sketch, 70% retornou `ATENCAO`, 85% retornou `PERIGO` e −1% e 101% retornaram `FALHA`. Os valores fora de escala foram injetados diretamente na função.
 
-**Situação da entrega.** A [planilha com fórmulas, gráfico e verificação teórica](aquisicao.xlsx) usa as [dez amostras da primeira rodada](amostras_serial.csv), todas em ADC zero. O gráfico deste README usa a rodada variada. Dos casos de aquisição do roteiro, resta registrar no Wokwi o botão pressionado com o potenciômetro **no mínimo** (A2).
+**Situação da entrega.** A [planilha com fórmulas, gráfico e verificação teórica](aquisicao.xlsx) usa as [dez amostras da primeira rodada](amostras_serial.csv), todas em ADC zero. O gráfico deste README usa a rodada variada.
+
+### Caso A2 — botão pressionado com ADC no mínimo
+
+No ensaio de 1 de dezembro de 2026, com o ADC em 0, as amostras 9–10 mostraram o botão solto (0), as amostras 11–15 registraram o botão pressionado (1) e as amostras 16–19 registraram a soltura (0). O percentual e a temperatura calculada permaneceram em zero, com estado `NORMAL` durante todo o trecho. [Trecho do monitor serial do Wokwi](evidencias/tp03-a2.csv)
 
 [Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1GXFc6svx61V-_sJiHfQAKj6fozzrrtp9/view) · [Índice das atividades](../README.md)

@@ -1,6 +1,6 @@
 # Verificação documental de rede
 
-Teste de conectividade do grafo extraído do arquivo `rede.drawio`, e verificação de unicidade do plano IP de `enderecamento.xlsx`. Não houve tráfego real, teste de CLP ou medição de tempo; conectividade física projetada não implica comunicação permitida por ACL. A preservação do controle local depende de lógica e configuração autônomas.
+Teste de conectividade do grafo extraído do arquivo [rede.drawio](../diagrama/rede.drawio), e verificação de unicidade do plano IP de [enderecamento.xlsx](../planilhas/enderecamento.xlsx). Não houve tráfego real, teste de CLP ou medição de tempo; conectividade física projetada não implica comunicação permitida por ACL. A preservação do controle local depende de lógica e configuração autônomas.
 
 | Caso | Resultado obtido no modelo | Situação |
 |---|---|---|

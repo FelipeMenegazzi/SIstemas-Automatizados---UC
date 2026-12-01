@@ -26,9 +26,9 @@ A expressão é `M = S AND G AND NOT E`. No CircuitVerse, E passa por uma invers
 | 1 | 1 | 0 | 1 | 1 | 1 |
 | 1 | 1 | 1 | 0 | 0 | 0 |
 
-Os oito resultados coincidiram. Na passagem de 110 para 111, acionar a emergência retirou a autorização mesmo com S e G mantidos em 1. [Tabela do CircuitVerse](evidencias/tp04-tabela.jpg) · [CSV do PLC em ordem de execução](evidencias/tp04-plc.csv) · [Ladder autorizado](evidencias/tp04-ladder-110.jpg) · [Ladder com emergência](evidencias/tp04-ladder-111.jpg)
+Os oito resultados coincidiram. Na passagem de 110 para 111, acionar a emergência retirou a autorização mesmo com S e G mantidos em 1. [Tabela do CircuitVerse](img/tp04-tabela.jpg) · [CSV do PLC em ordem de execução](tp04-plc.csv) · [Ladder autorizado](img/tp04-ladder-110.jpg) · [Ladder com emergência](img/tp04-ladder-111.jpg)
 
-![Oito leituras de M no circuito de partida do CircuitVerse](evidencias/tp04-partida-8-casos.jpg)
+![Oito leituras de M no circuito de partida do CircuitVerse](img/tp04-partida-8-casos.jpg)
 
 ## Verificação das portas isoladas
 
@@ -39,7 +39,7 @@ Os oito resultados coincidiram. Na passagem de 110 para 111, acionar a emergênc
 | 1 | 1 | 1 | 1 | 0 |
 | 1 | 0 | 0 | 1 | 0 |
 
-As três saídas foram lidas separadamente para cada combinação. O modelo lógico local também reproduziu as oito autorizações da partida. [Capturas das portas](evidencias/tp04-portas-4-casos.jpg) · [Verificação complementar](../validacao_local/resultados.csv)
+As três saídas foram lidas separadamente para cada combinação. O modelo lógico local também reproduziu as oito autorizações da partida. [Capturas das portas](img/tp04-portas-4-casos.jpg) · [Verificação complementar](../validacao_local/resultados.csv)
 
 **Pendência.** Publicar os links próprios do CircuitVerse e do PLC Simulator Online. O projeto do CircuitVerse foi salvo no navegador. O compartilhamento nas duas plataformas depende de autenticação.
 

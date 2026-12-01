@@ -23,7 +23,7 @@ O projeto tem oito telas ao contar os estados de Processo e a confirmação de p
 | P_101.MODE | ENUM | Leitura | Modo de controle |
 | COMM_PLC | ENUM | Leitura | Qualidade da comunicação com o CLP |
 
-[Dicionário em CSV](tags.csv)
+[Dicionário em CSV](testes/tags.csv)
 
 ## Cenários e evidências
 
@@ -37,7 +37,7 @@ O projeto tem oito telas ao contar os estados de Processo e a confirmação de p
 
 ![Tela Processo do supervisório com nível normal de 58%](evidencias/processo-normal.png)
 
-[Casos de teste em CSV](casos_teste.csv) · [Tela Manutenção](evidencias/manutencao.png) · [Origem das capturas](evidencias/README.md)
+[Casos de teste em CSV](testes/casos_teste.csv) · [Tela Manutenção](evidencias/manutencao.png) · [Origem das capturas](evidencias/README.md)
 
 **Apresentação offline.** Baixe o [supervisório em HTML](prototipo/supervisorio-r101.html) e abra-o no navegador. As oito telas funcionam com clique ou teclado. Seis usam exportações do projeto. As telas Processo H e Processo parado usam o desenho de Processo com os textos e estados dos respectivos frames. Os 34 destinos e as áreas de clique foram conferidos no HTML.
 
