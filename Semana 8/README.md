@@ -17,3 +17,7 @@ Dicionário mínimo: LT_101.PV (REAL, %, R), LT_101.QUALITY (ENUM, R), P_101.CMD
 Pendências: protótipo próprio em Present, link de visualização, tags.csv, casos_teste.csv e capturas das três telas. Contingência em diagrams.net se autenticação indisponível.
 
 Fonte: [material oficial do Prof. Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view).
+
+## Protótipo Figma
+[Supervisório R-101 — Processo](https://www.figma.com/design/IlMQtxB4Q9fQk4JgDBzCgU?node-id=1-219).
+Foram criadas as telas Processo, Alarmes e Manutenção, variantes para H, HH e BAD e confirmação de parada. Foram configuradas 37 ligações de navegação. Testes no modo Present e acesso público de visualização ainda pendentes.
