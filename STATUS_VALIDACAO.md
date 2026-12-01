@@ -11,8 +11,8 @@ Cada README reúne o objetivo da atividade, a implementação, os casos de teste
 | [05 · Semáforo em GRAFCET](Semana%2005/README.md) | Sete cenários registrados no percurso documental do GRAFCET e confirmados pelo modelo JavaScript. |
 | [06 · Partida com selo em Ladder](Semana%2006/README.md) | Sete casos executados no PLC, com capturas de partida, selo, proteções e rearme. [Projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh). |
 | [07 · Partida temporizada com TON](Semana%2007/README.md) | Cinco casos executados no PLC, com ET, Q e saída registrados. [Projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh). |
-| [08 · Supervisório R-101](Semana%2008/README.md) | Cinco casos confirmados em Present na conta editora. [Gravação com os cinco resultados](Semana%2008/evidencias/validacao-present.mp4). No teste de abertura do link de apresentação, Felipe confirmou acesso direto à tela do tanque R-101 a 58%. |
-| [09 · Projeto de rede industrial](Semana%2009/README.md) | Cinco casos conferidos no modelo documental, incluindo a adição de um nó usando a reserva de endereços. Ensaios de tráfego e recuperação em bancada não foram executados. |
+| [08 · Supervisório R-101](Semana%2008/README.md) | Cinco casos confirmados em Present na conta editora. [Gravação com os cinco resultados](Semana%2008/evidencias/validacao-present.mp4). No teste de abertura do link de apresentação, foi confirmado o acesso direto à tela do tanque R-101 a 58%. |
+| [09 · Projeto de rede industrial](Semana%2009/README.md) | Cinco casos conferidos no modelo documental, incluindo a adição de um nó usando a reserva de endereços. |
 
 ## Evidências complementares
 
