@@ -39,7 +39,7 @@ Os oito resultados coincidiram. Na passagem de 110 para 111, acionar a emergênc
 | 1 | 1 | 1 | 1 | 0 |
 | 1 | 0 | 0 | 1 | 0 |
 
-As três saídas foram lidas separadamente para cada combinação. O modelo lógico local também reproduziu as oito autorizações da partida. [Capturas das portas](img/tp04-portas-4-casos.jpg) · [Verificação complementar](../validacao_local/resultados.csv)
+As três saídas foram lidas separadamente para cada combinação. O modelo lógico local também reproduziu as oito autorizações da partida. [Capturas das portas](img/tp04-portas-4-casos.jpg)
 
 ## Arquivo do circuito
 
@@ -49,4 +49,4 @@ O projeto público foi reaberto pelo link acima. O Verilog gerado depois da publ
 
 No [projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh), a segunda rede usa `S`, `G` e o contato negado `E` para comandar a bobina `M`. A mesma montagem reúne as semanas 04, 06 e 07.
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/15Bxx6BKft5TjG4fNIg67gLViRJeiwH5q/view)

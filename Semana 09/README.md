@@ -42,4 +42,4 @@ As notas são estimativas de projeto. A compatibilidade é eliminatória. PROFIN
 
 **Situação da entrega.** Os cinco cenários têm resultado documental neste README. O CSV distingue a verificação documental dos ensaios em rede. A aba Testes da planilha conserva o roteiro original de bancada T01–T04. Não há medição de tráfego, latência ou tempo de recuperação. O enunciado define a entrega como projeto documental.
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/10YcaSFoi_WXUxfyV-Lhtw-oFXdbZAcPt/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/10YcaSFoi_WXUxfyV-Lhtw-oFXdbZAcPt/view)

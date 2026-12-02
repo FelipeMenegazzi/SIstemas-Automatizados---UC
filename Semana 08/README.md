@@ -49,4 +49,4 @@ A captura do arquivo de design reúne as oito telas. Na última linha, a tela **
 
 **Acesso pelo link.** Felipe executou os cinco casos com a conta que pode editar o projeto. Em uma verificação separada da gravação, o link de apresentação abriu diretamente na tela Processo, com o tanque R-101 a 58%.
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1dGub1SgLG6ow-JXdC2GyvxlerBF-0XfF/view)

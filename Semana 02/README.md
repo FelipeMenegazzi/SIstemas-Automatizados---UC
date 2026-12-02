@@ -45,4 +45,4 @@ Em 1 de dezembro de 2026, o monitor serial registrou as três séries abaixo. O 
 
 [26 observações do monitor serial](evidencias/tp02-series.csv)
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1YC2IovHsvDd97F1cDA1L0QMdBfSbAcwP/view)

@@ -26,8 +26,8 @@ No desenho, o contorno duplo identifica E0. Cada barra marca uma transição e a
 | T06 | E2 com 3,0 s | E0, vermelho | E0 |
 | T07 | Reinício durante E2 | E0, vermelho | E0 |
 
-A leitura da fonte editável acompanhou as três barras. Em tempo acumulado de ciclo, E0 está marcada de 0 até antes de 8 s, E1 de 8 até antes de 18 s e E2 de 18 até antes de 21 s. Em 21 s, a última barra devolve a marcação a E0. Assim, em 8,1 s a cor é verde, em 18,1 s é amarela e em 21,1 s é vermelha. Na reinicialização, o contorno duplo determina E0. O teste JavaScript de reinício também retornou E0. Em falha, o projeto pressupõe a possibilidade de retornar ao vermelho se o hardware permitir. Os intervalos são parâmetros didáticos. [Notas de projeto](NOTAS.md) · [Código do modelo](../validacao_local/modelos.js) · [Resultados executados](../validacao_local/resultados.csv)
+A leitura da fonte editável acompanhou as três barras. Em tempo acumulado de ciclo, E0 está marcada de 0 até antes de 8 s, E1 de 8 até antes de 18 s e E2 de 18 até antes de 21 s. Em 21 s, a última barra devolve a marcação a E0. Assim, em 8,1 s a cor é verde, em 18,1 s é amarela e em 21,1 s é vermelha. Na reinicialização, o contorno duplo determina E0. O teste JavaScript de reinício também retornou E0. Em falha, o projeto pressupõe a possibilidade de retornar ao vermelho se o hardware permitir. Os intervalos são parâmetros didáticos. [Notas de projeto](NOTAS.md)
 
 **Situação da entrega.** O [CSV do percurso documental](casos_teste.csv) registra os sete casos conferidos por leitura do GRAFCET. As saídas da última coluna da tabela acima vêm da execução separada do modelo JavaScript. Os tempos indicam transições do projeto, sem cronometragem de um semáforo físico.
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1D6k-N5wZDGC1FtJXwEs0PAnkyTyrHSpD/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1D6k-N5wZDGC1FtJXwEs0PAnkyTyrHSpD/view)

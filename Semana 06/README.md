@@ -28,8 +28,8 @@ Os três permissivos estão em série antes da derivação. O contato START e o 
 | T06 | Abrir OL_OK com o motor ligado | 0 | [0 · sobrecarga](capturas/tp06-sobrecarga.jpg) |
 | T07 | Restabelecer os permissivos com START solto | 0 | [0 · rearme](capturas/tp06-rearme.jpg) |
 
-Para repetir T03, T04 e T06, parta novamente o motor antes de abrir a proteção seguinte. A liberação com START mantido pode gerar nova partida pela própria equação. A evidência de T07 corresponde ao rearme com START solto. [Casos de teste](casos_teste.csv) · [14 estados em ordem de execução](tp06-plc.csv) · [Modelo lógico complementar](../validacao_local/resultados.csv)
+Para repetir T03, T04 e T06, parta novamente o motor antes de abrir a proteção seguinte. A liberação com START mantido pode gerar nova partida pela própria equação. A evidência de T07 corresponde ao rearme com START solto. [Casos de teste](casos_teste.csv) · [14 estados em ordem de execução](tp06-plc.csv)
 
 No [projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh), a primeira rede contém o selo. O contato `MOTOR` fica em paralelo com `START`, após `STOP_OK`, `EMG_OK` e `OL_OK`.
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1CMZ3R_kyNFNiGYkceYQL-YtTW4_NngTm/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1CMZ3R_kyNFNiGYkceYQL-YtTW4_NngTm/view)

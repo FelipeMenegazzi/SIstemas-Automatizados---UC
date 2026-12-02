@@ -23,10 +23,10 @@ Para reproduzir, mantenha os permissivos em 1, acione START e observe ET, Q e MO
 | T04 | Acionar emergência com saída ligada | Zerar e desligar | 0 ms | 0 | 0 |
 | T05 | Liberar a falha com START solto | Permanecer desligada | 0 ms | 0 | 0 |
 
-T01 foi registrado aos 2015 ms de observação e T02 aos 3063 ms. A tabela informa o ET exibido pelo temporizador. T03 foi feito em um segundo ciclo. [Casos de teste](casos_teste.csv) · [Medições de ET, Q e saída](evidencias/tp07-plc.csv) · [Reset por emergência](evidencias/tp07-reset.jpg) · [Modelo lógico complementar](../validacao_local/resultados.csv)
+T01 foi registrado aos 2015 ms de observação e T02 aos 3063 ms. A tabela informa o ET exibido pelo temporizador. T03 foi feito em um segundo ciclo. [Casos de teste](casos_teste.csv) · [Medições de ET, Q e saída](evidencias/tp07-plc.csv) · [Reset por emergência](evidencias/tp07-reset.jpg)
 
 ![Temporizador com PT e ET em 3000 ms e saída ligada](evidencias/tp07-ativado.jpg)
 
 No [projeto compartilhado no PLC Simulator](https://app.plcsimulator.online/xOsPDA7oOt0Q7dPwtSyh), a terceira rede contém o temporizador `T1` (TON), ajustado em 3000 ms, e a saída `MOTOR_DELAY`.
 
-[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1aAAJjfQKAnBg_l3YS_dTPwFVBHH0RDNd/view) · [Índice das atividades](../README.md)
+[Enunciado da semana · Prof. Robson Calvetti](https://drive.google.com/file/d/1aAAJjfQKAnBg_l3YS_dTPwFVBHH0RDNd/view)
